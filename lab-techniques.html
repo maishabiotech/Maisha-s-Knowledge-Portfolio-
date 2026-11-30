@@ -1,0 +1,764 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laboratory Techniques | Maisha's Knowledge Portfolio</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75CD498TE3"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-75CD498TE3');
+</script>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #263449;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #101d3a, #24547b);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+header p {
+  max-width: 760px;
+  margin: auto;
+  color: #dce8f5;
+}
+
+nav {
+  background: white;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+nav a {
+  color: #244c75;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.intro {
+  color: #56677c;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  color: #183653;
+  font-size: 25px;
+  margin: 38px 0 16px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin: 15px 0;
+}
+
+.caption {
+  font-size: 12px;
+  color: #78869a;
+  margin: -5px 0 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(20,40,70,0.07);
+}
+
+.card img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #204d73;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.card p {
+  color: #58697d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e7eff7;
+  color: #28577d;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.info-box {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin: 18px 0;
+  box-shadow: 0 3px 12px rgba(20,40,70,0.05);
+}
+
+.info-box h3 {
+  color: #204d73;
+  margin-bottom: 10px;
+}
+
+.info-box ul {
+  padding-left: 22px;
+}
+
+.info-box li {
+  margin-bottom: 7px;
+}
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.step {
+  background: #e8f0f8;
+  color: #214d72;
+  text-align: center;
+  padding: 15px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.step span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.note {
+  background: #fff7e7;
+  border-left: 4px solid #d6a33c;
+  padding: 16px;
+  border-radius: 7px;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin: 15px 0 25px;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #dce4ed;
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #e7eff7;
+  color: #204d73;
+}
+
+tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+footer {
+  background: #101d3a;
+  color: #dce5ef;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 45px;
+  font-size: 13px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+a {
+  color: #1d5b91;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 26px; }
+  .hero-image { height: 210px; }
+  .section-title { font-size: 22px; }
+  nav a { display: inline-block; margin: 5px 7px; }
+  table { font-size: 12px; }
+  th, td { padding: 8px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Laboratory Techniques</h1>
+  <p>
+    A visual learning guide to essential microbiological,
+    molecular biology and clinical laboratory techniques.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="learning.html">Learning Hub</a>
+  <a href="medical-microbiology.html">Medical Microbiology</a>
+  <a href="research-projects.html">Research</a>
+</nav>
+
+<main class="container">
+
+<p class="intro">
+  Laboratory techniques are fundamental to microbiological diagnosis,
+  molecular research and biotechnology. This section introduces the
+  principles, purposes, workflows and observations associated with
+  important laboratory methods.
+</p>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Female_scientist_with_DNA_sample_pippetting.jpg"
+alt="Laboratory scientist pipetting a DNA sample">
+
+<p class="caption">
+  Laboratory pipetting and sample preparation.
+  Image: <a href="https://commons.wikimedia.org/wiki/File:Female_scientist_with_DNA_sample_pippetting.jpg" target="_blank">Wikimedia Commons / NCI</a>.
+</p>
+
+<h2 class="section-title">01. Specimen Collection & Processing</h2>
+
+<div class="info-box">
+<h3>Purpose</h3>
+<p>
+Specimen collection is the first and one of the most important stages
+of laboratory investigation. Poor-quality specimens can lead to
+misleading results.
+</p>
+<h3>General workflow</h3>
+<div class="workflow">
+<div class="step"><span>🧾</span>Patient Identification</div>
+<div class="step"><span>🧪</span>Specimen Collection</div>
+<div class="step"><span>📦</span>Proper Transport</div>
+<div class="step"><span>🔍</span>Quality Assessment</div>
+<div class="step"><span>🧫</span>Processing</div>
+</div>
+<h3>Important considerations</h3>
+<ul>
+<li>Use the appropriate sterile collection container.</li>
+<li>Ensure correct patient and specimen labelling.</li>
+<li>Check specimen volume, quality and collection time.</li>
+<li>Maintain appropriate transport conditions.</li>
+<li>Follow laboratory acceptance and rejection criteria.</li>
+</ul>
+</div>
+
+<h2 class="section-title">02. Aseptic Technique</h2>
+
+<div class="grid">
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inoculating_loop_and_wire_used_in_Microbiology_Laboratory.jpg"
+alt="Inoculating loop and wire">
+<div class="card-content">
+<span class="tag">Microbiology</span>
+<h3>Inoculating Loop</h3>
+<p>
+An inoculating loop is used to transfer a small amount of microbial
+material during culture work. Different loop types and sizes serve
+different laboratory purposes.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inoculating_plate_agar.jpg"
+alt="Inoculation needle on an agar plate">
+<div class="card-content">
+<span class="tag">Aseptic Practice</span>
+<h3>Inoculation of Culture Media</h3>
+<p>
+Aseptic technique helps prevent unwanted contamination during the
+transfer of specimens or cultures to laboratory media.
+</p>
+</div>
+</div>
+</div>
+
+<div class="info-box">
+<h3>Core principles</h3>
+<ul>
+<li>Maintain a clean and organised workspace.</li>
+<li>Use sterile equipment and appropriate PPE.</li>
+<li>Minimise unnecessary exposure of sterile materials.</li>
+<li>Prevent cross-contamination between samples.</li>
+<li>Follow validated biosafety procedures and laboratory SOPs.</li>
+</ul>
+</div>
+
+<h2 class="section-title">03. Culture Media Preparation</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Bacterial_cell_culture_on_agar_plate_(Microscope_conformation).jpg"
+alt="Agar plate used for bacterial culture">
+
+<div class="info-box">
+<h3>What is culture media?</h3>
+<p>
+Culture media provide nutrients and suitable conditions for the
+growth of microorganisms in laboratory settings.
+</p>
+<h3>General preparation stages</h3>
+<div class="workflow">
+<div class="step"><span>⚖️</span>Weighing Ingredients</div>
+<div class="step"><span>💧</span>Dissolving</div>
+<div class="step"><span>🌡️</span>Sterilisation</div>
+<div class="step"><span>🧫</span>Dispensing</div>
+<div class="step"><span>🔎</span>Quality Check</div>
+</div>
+<p style="margin-top:14px;">
+Common media include nutrient agar, blood agar, MacConkey agar,
+Mueller-Hinton agar and other selective or differential media.
+</p>
+</div>
+
+<h2 class="section-title">04. Bacterial Isolation & Streak Plate Technique</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Streak_plates.png"
+alt="Streak plate method illustration">
+
+<p class="caption">
+Streak plate illustration.
+Image: <a href="https://commons.wikimedia.org/wiki/File:Streak_plates.png" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Principle</h3>
+<p>
+The streak plate method progressively separates microbial cells
+across the surface of solid culture medium. The goal is to obtain
+well-separated colonies that may be used for further investigation.
+</p>
+<h3>Conceptual workflow</h3>
+<div class="workflow">
+<div class="step"><span>🧫</span>Inoculum</div>
+<div class="step"><span>〰️</span>Streaking</div>
+<div class="step"><span>🔬</span>Colony Separation</div>
+<div class="step"><span>⭕</span>Isolated Colonies</div>
+<div class="step"><span>🧪</span>Further Testing</div>
+</div>
+<h3>What to observe</h3>
+<ul>
+<li>Colony size and shape.</li>
+<li>Colour and pigmentation.</li>
+<li>Surface and texture.</li>
+<li>Margin and elevation.</li>
+<li>Haemolysis, when using appropriate blood-containing media.</li>
+</ul>
+</div>
+
+<h2 class="section-title">05. Gram Staining</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Gram_stain_01.jpg"
+alt="Gram-positive cocci and Gram-negative bacilli under microscope">
+
+<p class="caption">
+Gram-positive cocci appear purple, while Gram-negative bacilli appear pink.
+Image: <a href="https://commons.wikimedia.org/wiki/File:Gram_stain_01.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Principle</h3>
+<p>
+Gram staining is a differential staining technique that classifies
+many bacteria according to differences in their cell envelope
+and their response to the staining process.
+</p>
+<h3>Four main reagents</h3>
+<ol style="padding-left:22px;">
+<li>Crystal violet – primary stain.</li>
+<li>Gram's iodine – mordant.</li>
+<li>Decolouriser – removes the primary stain from susceptible cells.</li>
+<li>Safranin – counterstain.</li>
+</ol>
+<h3>Interpretation</h3>
+<ul>
+<li><b>Gram-positive:</b> Purple or violet.</li>
+<li><b>Gram-negative:</b> Pink or red.</li>
+<li><b>Cocci:</b> Round or spherical forms.</li>
+<li><b>Bacilli:</b> Rod-shaped forms.</li>
+</ul>
+</div>
+
+<h2 class="section-title">06. Common Biochemical Tests</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Enzyme Detection</span>
+<h3>Catalase Test</h3>
+<p>Detects the catalase enzyme. A positive reaction is characterised
+by bubble formation when the appropriate reagent is added.</p>
+<p><b>Useful in:</b> Differentiating many Staphylococcus isolates
+from Streptococcus and Enterococcus isolates.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Enzyme Detection</span>
+<h3>Coagulase Test</h3>
+<p>Detects coagulase activity. Different test formats detect
+different forms of coagulase activity.</p>
+<p><b>Useful in:</b> Identification of typical Staphylococcus aureus
+isolates in an appropriate testing scheme.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Enzyme Detection</span>
+<h3>Oxidase Test</h3>
+<p>Detects cytochrome c oxidase. A rapid colour change to purple
+indicates a positive reaction within the specified reading time.</p>
+<p><b>Useful in:</b> Differentiating groups of Gram-negative bacteria.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Metabolic Test</span>
+<h3>Indole Test</h3>
+<p>Assesses the ability of an organism to produce indole from
+tryptophan. A positive result typically produces a red ring
+with an appropriate reagent.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Metabolic Test</span>
+<h3>Urease Test</h3>
+<p>Detects the enzyme urease, which hydrolyses urea.
+A positive reaction commonly produces a pink colour
+in the appropriate medium.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<span class="tag">Identification</span>
+<h3>TSI Agar</h3>
+<p>Triple Sugar Iron agar helps assess carbohydrate fermentation,
+gas production and hydrogen sulphide production.</p>
+<p>Blackening indicates hydrogen sulphide production in the test medium.</p>
+</div>
+</div>
+
+</div>
+
+<h2 class="section-title">07. Antibiotic Susceptibility Testing (AST)</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Antibiotic_susceptibility_disk_diffusion.jpg"
+alt="Antibiotic disc diffusion susceptibility testing">
+
+<p class="caption">
+Antibiotic susceptibility testing by disc diffusion.
+Image: <a href="https://commons.wikimedia.org/wiki/File:Antibiotic_susceptibility_disk_diffusion.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Kirby-Bauer Disc Diffusion Method</h3>
+<p>
+This method evaluates bacterial susceptibility to selected antibiotics
+by measuring zones of inhibition around antimicrobial discs on
+a suitable agar medium.
+</p>
+<h3>General workflow</h3>
+<div class="workflow">
+<div class="step"><span>🦠</span>Pure Isolate</div>
+<div class="step"><span>🧫</span>Standardised Inoculum</div>
+<div class="step"><span>💊</span>Antibiotic Discs</div>
+<div class="step"><span>📏</span>Zone Measurement</div>
+<div class="step"><span>📋</span>Interpretation</div>
+</div>
+<h3>Important observations</h3>
+<ul>
+<li>Measure inhibition zones accurately in millimetres.</li>
+<li>Use the correct organism-specific and drug-specific breakpoints.</li>
+<li>Include appropriate quality-control procedures.</li>
+<li>Interpret results using the current applicable CLSI or EUCAST standard.</li>
+</ul>
+</div>
+
+<div class="note">
+AST interpretation is not based on zone size alone. The organism,
+antibiotic, testing method and current breakpoint standard all matter.
+</div>
+
+<h2 class="section-title">08. DNA Extraction</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_Extraction.jpg"
+alt="DNA extraction demonstration">
+
+<p class="caption">
+DNA extraction demonstration using plant material.
+This image illustrates the concept, not a clinical bacterial extraction protocol.
+Image: <a href="https://commons.wikimedia.org/wiki/File:DNA_Extraction.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Principle</h3>
+<p>
+DNA extraction involves releasing genetic material from cells and
+separating it from proteins, lipids, cellular debris and other
+components that may interfere with downstream applications.
+</p>
+<h3>General stages</h3>
+<div class="workflow">
+<div class="step"><span>🧬</span>Cell Lysis</div>
+<div class="step"><span>🧹</span>Removal of Contaminants</div>
+<div class="step"><span>🧪</span>DNA Purification</div>
+<div class="step"><span>💧</span>DNA Elution</div>
+<div class="step"><span>📊</span>DNA Assessment</div>
+</div>
+<h3>Applications</h3>
+<ul>
+<li>PCR and molecular identification.</li>
+<li>Detection of selected genetic markers.</li>
+<li>Genetic diversity studies.</li>
+<li>Sequencing and other molecular research.</li>
+</ul>
+</div>
+
+<h2 class="section-title">09. Polymerase Chain Reaction (PCR)</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Thermal_cycler_for_PCR.jpg"
+alt="PCR thermal cycler">
+
+<p class="caption">
+A thermal cycler used in PCR.
+Image: <a href="https://commons.wikimedia.org/wiki/File:Thermal_cycler_for_PCR.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>What is PCR?</h3>
+<p>
+Polymerase Chain Reaction is a molecular technique used to amplify
+a selected DNA region, producing many copies of a target sequence.
+</p>
+<h3>Three main stages of conventional PCR</h3>
+<div class="workflow">
+<div class="step"><span>🔥</span>Denaturation</div>
+<div class="step"><span>🧬</span>Annealing</div>
+<div class="step"><span>🧫</span>Extension</div>
+</div>
+<ul>
+<li><b>Denaturation:</b> Double-stranded DNA separates into single strands.</li>
+<li><b>Annealing:</b> Primers bind to complementary target sequences.</li>
+<li><b>Extension:</b> DNA polymerase synthesises new DNA strands.</li>
+</ul>
+<h3>Essential PCR components</h3>
+<ul>
+<li>Template DNA.</li>
+<li>Forward and reverse primers.</li>
+<li>DNA polymerase.</li>
+<li>dNTPs.</li>
+<li>Reaction buffer and magnesium ions.</li>
+<li>Nuclease-free water.</li>
+</ul>
+</div>
+
+<div class="note">
+A positive PCR result indicates detection of the targeted DNA sequence
+under the assay conditions. Appropriate positive, negative and
+contamination controls are essential for reliable interpretation.
+</div>
+
+<h2 class="section-title">10. Agarose Gel Electrophoresis</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Agarose_Gel_DNA_Electrophoresis.jpg"
+alt="DNA bands in an agarose gel">
+
+<p class="caption">
+Agarose gel DNA electrophoresis.
+Image: <a href="https://commons.wikimedia.org/wiki/File:Agarose_Gel_DNA_Electrophoresis.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Principle</h3>
+<p>
+Agarose gel electrophoresis separates DNA fragments according to
+their size as they migrate through a gel under an electric field.
+Smaller DNA fragments generally move faster and farther than larger
+fragments under comparable conditions.
+</p>
+<h3>What is seen on the gel?</h3>
+<ul>
+<li><b>DNA ladder:</b> Reference fragments of known sizes.</li>
+<li><b>Sample bands:</b> DNA fragments present in a sample.</li>
+<li><b>Positive control:</b> Helps confirm the assay worked as expected.</li>
+<li><b>Negative control:</b> Helps identify possible contamination.</li>
+</ul>
+<h3>Applications</h3>
+<ul>
+<li>Checking PCR amplification.</li>
+<li>Estimating DNA fragment size.</li>
+<li>Assessing DNA integrity.</li>
+<li>Comparing molecular samples.</li>
+</ul>
+</div>
+
+<h2 class="section-title">11. Laboratory Instruments & Their Uses</h2>
+
+<table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Primary Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microscope</td>
+<td>Observation of cells and microorganisms.</td>
+</tr>
+<tr>
+<td>Autoclave</td>
+<td>Sterilisation using validated moist-heat cycles.</td>
+</tr>
+<tr>
+<td>Incubator</td>
+<td>Maintains controlled conditions for laboratory applications.</td>
+</tr>
+<tr>
+<td>Refrigerator</td>
+<td>Storage of temperature-sensitive reagents and materials.</td>
+</tr>
+<tr>
+<td>Centrifuge</td>
+<td>Separates sample components by centrifugal force.</td>
+</tr>
+<tr>
+<td>Micropipette</td>
+<td>Accurate measurement and transfer of small liquid volumes.</td>
+</tr>
+<tr>
+<td>Thermal Cycler</td>
+<td>Controls temperature cycles during conventional PCR.</td>
+</tr>
+<tr>
+<td>Gel Electrophoresis Unit</td>
+<td>Separates DNA fragments in an agarose gel.</td>
+</tr>
+<tr>
+<td>Biological Safety Cabinet</td>
+<td>Provides containment for specified biological procedures.</td>
+</tr>
+</tbody>
+</table>
+
+<h2 class="section-title">12. Laboratory Quality & Safety</h2>
+
+<div class="info-box">
+<ul>
+<li>Always wear appropriate personal protective equipment.</li>
+<li>Follow standard precautions and laboratory biosafety requirements.</li>
+<li>Use calibrated instruments and validated methods.</li>
+<li>Maintain proper labelling and documentation.</li>
+<li>Include required positive and negative controls.</li>
+<li>Prevent sample mix-ups and cross-contamination.</li>
+<li>Dispose of biological and chemical waste appropriately.</li>
+<li>Follow institutional SOPs and supervisor instructions.</li>
+</ul>
+</div>
+
+<h2 class="section-title">Further Learning & References</h2>
+
+<div class="info-box">
+<ul>
+<li><a href="https://www.cdc.gov/lab-training/" target="_blank">CDC Laboratory Training</a></li>
+<li><a href="https://www.who.int/teams/integrated-health-services/infection-prevention-control" target="_blank">WHO Infection Prevention and Control</a></li>
+<li><a href="https://asm.org/" target="_blank">American Society for Microbiology</a></li>
+<li><a href="https://clsi.org/" target="_blank">Clinical and Laboratory Standards Institute</a></li>
+<li><a href="https://www.eucast.org/" target="_blank">EUCAST – Antimicrobial Susceptibility Testing</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/books/" target="_blank">NCBI Bookshelf – Biomedical Learning Resources</a></li>
+</ul>
+</div>
+
+<p class="caption">
+All content is provided for educational purposes. The images are
+linked to Wikimedia Commons and individual image licensing details
+should be checked before reuse. Practical procedures must follow
+validated laboratory SOPs, biosafety requirements and supervisor guidance.
+</p>
+
+</main>
+
+<footer>
+<p>© 2026 Maisha's Knowledge Portfolio</p>
+<p>Laboratory Techniques • Microbiology • Molecular Biology</p>
+<p><a href="learning.html">← Back to Learning Hub</a></p>
+</footer>
+
+</body>
+</html>

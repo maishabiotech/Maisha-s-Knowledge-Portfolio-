@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Biology | Maisha's Knowledge Portfolio</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75CD498TE3"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-75CD498TE3');
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6fb;
+ color:#263445;
+ line-height:1.75;
+}
+header{
+ background:linear-gradient(135deg,#101d3b,#28577d);
+ color:white;
+ text-align:center;
+ padding:48px 20px;
+}
+header h1{font-size:30px;margin:0}
+header p{max-width:720px;margin:12px auto;color:#e1eaf5}
+nav{
+ background:white;
+ padding:14px;
+ text-align:center;
+ box-shadow:0 2px 8px #00000010;
+}
+nav a{color:#174b78;text-decoration:none;font-weight:bold}
+.container{max-width:950px;margin:28px auto;padding:0 16px}
+.card{
+ background:white;
+ padding:23px;
+ border-radius:14px;
+ margin-bottom:22px;
+ box-shadow:0 3px 14px #1b355010;
+}
+h2{color:#173e66;margin-top:0}
+h3{color:#245b83}
+.tag{
+ display:inline-block;
+ background:#e8f1fa;
+ color:#24527a;
+ padding:4px 11px;
+ border-radius:20px;
+ font-size:12px;
+ font-weight:bold;
+}
+.diagram{
+ background:#f5f8fc;
+ border-radius:12px;
+ padding:16px;
+ margin:16px 0;
+ text-align:center;
+ overflow:hidden;
+}
+.diagram svg{width:100%;max-width:520px;height:auto}
+.caption{font-size:13px;color:#687789;text-align:center}
+.manual{
+ background:#f5f8fc;
+ border-left:4px solid #3977a8;
+ padding:14px 18px;
+ border-radius:8px;
+ margin-top:15px;
+}
+.note{
+ background:#fff6e5;
+ border-left:4px solid #d89a28;
+ padding:13px 16px;
+ border-radius:8px;
+ margin-top:14px;
+}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+td,th{border:1px solid #dce4ed;padding:10px;text-align:left}
+th{background:#eaf1f8;color:#173e66}
+a{color:#17669b}
+footer{text-align:center;padding:25px;color:#718096;font-size:13px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Molecular Biology</h1>
+<p>Understanding the molecular mechanisms of life, from DNA structure and gene expression to modern molecular diagnostic techniques.</p>
+</header>
+
+<nav>
+<a href="learning.html">← Back to Learning Hub</a>
+</nav>
+
+<div class="container">
+
+<section class="card">
+<h2>Introduction to Molecular Biology</h2>
+<p>
+Molecular biology is the branch of biological science that explores
+life at the molecular level. It focuses mainly on DNA, RNA, proteins
+and the mechanisms that regulate genetic information.
+</p>
+<p>
+It helps us understand how genetic information is stored, copied,
+expressed and regulated inside living cells. Molecular biology is
+also fundamental to biotechnology, genetic engineering, medical
+diagnostics and biomedical research.
+</p>
+</section>
+
+<!-- DNA AND RNA -->
+<section class="card">
+<span class="tag">Molecular Fundamentals</span>
+<h2>1. DNA and RNA</h2>
+
+<p><b>DNA (Deoxyribonucleic Acid)</b> stores hereditary information.
+It is generally composed of two complementary strands arranged
+in a double helix.</p>
+
+<p><b>RNA (Ribonucleic Acid)</b> plays important roles in gene
+expression and protein synthesis. Most RNA molecules are single-stranded.</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 230" xmlns="http://www.w3.org/2000/svg">
+<text x="250" y="20" text-anchor="middle" fill="#173e66" font-size="17" font-weight="bold">DNA Double Helix (Simplified)</text>
+<path d="M100 35 C390 75 110 145 400 195" fill="none" stroke="#2876ae" stroke-width="5"/>
+<path d="M400 35 C110 75 390 145 100 195" fill="none" stroke="#d27a48" stroke-width="5"/>
+<g stroke="#8294a8" stroke-width="2">
+<path d="M150 44 L350 44"/><path d="M205 64 L295 64"/>
+<path d="M245 91 L255 91"/><path d="M205 119 L295 119"/>
+<path d="M150 151 L350 151"/><path d="M105 181 L395 181"/>
+</g>
+<g fill="#173e66" font-size="12">
+<text x="110" y="220">Sugar-phosphate backbones and complementary base pairs</text>
+</g>
+</svg>
+<p class="caption">Illustrative diagram of the DNA double helix.</p>
+</div>
+
+<h3>Four DNA nitrogenous bases</h3>
+<table>
+<tr><th>Base</th><th>Abbreviation</th><th>Pairing</th></tr>
+<tr><td>Adenine</td><td>A</td><td>Thymine (T)</td></tr>
+<tr><td>Thymine</td><td>T</td><td>Adenine (A)</td></tr>
+<tr><td>Guanine</td><td>G</td><td>Cytosine (C)</td></tr>
+<tr><td>Cytosine</td><td>C</td><td>Guanine (G)</td></tr>
+</table>
+
+<h3>Major types of RNA</h3>
+<ul>
+<li><b>mRNA:</b> Carries genetic information from DNA to ribosomes.</li>
+<li><b>tRNA:</b> Brings amino acids during protein synthesis.</li>
+<li><b>rRNA:</b> Forms a structural and functional component of ribosomes.</li>
+</ul>
+</section>
+
+<!-- CENTRAL DOGMA -->
+<section class="card">
+<span class="tag">Gene Expression</span>
+<h2>2. Central Dogma of Molecular Biology</h2>
+
+<p>The central dogma describes the general flow of genetic
+information from DNA to RNA and then to protein.</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 190" xmlns="http://www.w3.org/2000/svg">
+<rect x="20" y="55" width="115" height="60" rx="12" fill="#dceafa" stroke="#2876ae"/>
+<rect x="192" y="55" width="115" height="60" rx="12" fill="#e5f3e9" stroke="#38845a"/>
+<rect x="365" y="55" width="115" height="60" rx="12" fill="#fff0dc" stroke="#cf8734"/>
+<g font-size="19" font-weight="bold" text-anchor="middle" fill="#173e66">
+<text x="77" y="91">DNA</text>
+<text x="249" y="91">RNA</text>
+<text x="422" y="91">Protein</text>
+</g>
+<g stroke="#536b83" stroke-width="2" fill="none">
+<path d="M137 85 H185 M177 78 L185 85 L177 92"/>
+<path d="M309 85 H358 M350 78 L358 85 L350 92"/>
+</g>
+<g fill="#536b83" font-size="12" text-anchor="middle">
+<text x="162" y="42">Transcription</text>
+<text x="333" y="42">Translation</text>
+</g>
+<path d="M75 123 Q250 180 425 123" fill="none" stroke="#a26ab4" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="250" y="173" fill="#81518e" text-anchor="middle" font-size="12">DNA replication: DNA → DNA</text>
+</svg>
+</div>
+
+<h3>Three important processes</h3>
+<p><b>DNA Replication:</b> DNA makes a copy of itself before cell division.</p>
+<p><b>Transcription:</b> Genetic information in DNA is used to produce RNA.</p>
+<p><b>Translation:</b> Ribosomes read mRNA information to synthesize proteins.</p>
+
+<div class="note">
+The central dogma is a simplified model of information flow.
+Some biological systems, such as retroviruses, use reverse transcription.
+</div>
+</section>
+
+<!-- DNA EXTRACTION -->
+<section class="card">
+<span class="tag">Laboratory Technique</span>
+<h2>3. DNA Extraction</h2>
+
+<p><b>Principle:</b> DNA extraction involves breaking open cells,
+removing proteins and other cellular components, and recovering
+DNA in a suitable solution.</p>
+
+<h3>Major stages</h3>
+<ol>
+<li><b>Cell lysis:</b> Disruption of the cell membrane and, where applicable, the nuclear membrane.</li>
+<li><b>Removal of contaminants:</b> Separation of proteins, lipids and other cellular materials.</li>
+<li><b>DNA purification:</b> Recovery of DNA using an appropriate extraction method.</li>
+<li><b>DNA elution:</b> Collection of purified DNA in a suitable buffer or solution.</li>
+</ol>
+
+<div class="diagram">
+<svg viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+<g fill="#dceafa" stroke="#2876ae" stroke-width="1.5">
+<rect x="8" y="25" width="105" height="55" rx="8"/>
+<rect x="137" y="25" width="105" height="55" rx="8"/>
+<rect x="266" y="25" width="105" height="55" rx="8"/>
+<rect x="395" y="25" width="97" height="55" rx="8"/>
+</g>
+<g fill="#173e66" font-size="12" text-anchor="middle">
+<text x="60" y="57">Cell lysis</text>
+<text x="189" y="57">Purification</text>
+<text x="318" y="57">DNA recovery</text>
+<text x="443" y="57">DNA sample</text>
+</g>
+<g stroke="#536b83" stroke-width="2">
+<path d="M114 52 H133 M127 46 L133 52 L127 58"/>
+<path d="M243 52 H262 M256 46 L262 52 L256 58"/>
+<path d="M372 52 H391 M385 46 L391 52 L385 58"/>
+</g>
+</svg>
+<p class="caption">Simplified overview of DNA extraction.</p>
+</div>
+
+<h3>Applications</h3>
+<ul>
+<li>PCR and molecular diagnostics</li>
+<li>Genetic research and sequencing</li>
+<li>Genotyping and mutation analysis</li>
+<li>Microbial identification studies</li>
+</ul>
+
+<div class="manual">
+<h3>Basic Laboratory User Guide</h3>
+<ol>
+<li>Identify the sample type and select a validated extraction method.</li>
+<li>Label sample tubes carefully and organize the work area.</li>
+<li>Follow the selected kit or laboratory SOP for cell lysis and purification.</li>
+<li>Recover the purified DNA using the specified elution procedure.</li>
+<li>Assess DNA quantity and quality using an appropriate method.</li>
+<li>Store the extracted DNA under the recommended conditions.</li>
+</ol>
+</div>
+</section>
+
+<!-- PCR -->
+<section class="card">
+<span class="tag">Molecular Amplification</span>
+<h2>4. Polymerase Chain Reaction (PCR)</h2>
+
+<p><b>Principle:</b> PCR is a molecular technique used to amplify
+a specific DNA region, producing many copies from a small amount
+of starting DNA.</p>
+
+<h3>Essential components</h3>
+<ul>
+<li>Template DNA</li>
+<li>Forward and reverse primers</li>
+<li>Thermostable DNA polymerase</li>
+<li>dNTPs (DNA building blocks)</li>
+<li>Reaction buffer and required cofactors</li>
+</ul>
+
+<h3>Three main stages of PCR</h3>
+<div class="diagram">
+<svg viewBox="0 0 500 205" xmlns="http://www.w3.org/2000/svg">
+<g>
+<rect x="15" y="35" width="140" height="110" rx="12" fill="#e7effb" stroke="#2876ae"/>
+<rect x="180" y="35" width="140" height="110" rx="12" fill="#e7f4e9" stroke="#38845a"/>
+<rect x="345" y="35" width="140" height="110" rx="12" fill="#fff0dc" stroke="#cf8734"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#173e66" font-weight="bold">
+<text x="85" y="60">1. Denaturation</text>
+<text x="250" y="60">2. Annealing</text>
+<text x="415" y="60">3. Extension</text>
+</g>
+<g stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M48 85 L122 85 M48 100 L122 100" stroke="#2876ae"/>
+<path d="M215 90 L285 90 M215 105 L285 105" stroke="#38845a"/>
+<path d="M380 85 L450 85 M380 100 L450 100 M415 85 L415 100" stroke="#cf8734"/>
+</g>
+<g fill="#536b83" font-size="11" text-anchor="middle">
+<text x="85" y="126">DNA strands separate</text>
+<text x="250" y="126">Primers bind</text>
+<text x="415" y="126">New DNA is synthesized</text>
+</g>
+<text x="250" y="180" fill="#536b83" font-size="12" text-anchor="middle">These stages repeat in controlled thermal cycles.</text>
+</svg>
+<p class="caption">Illustration of the three major PCR stages.</p>
+</div>
+
+<h3>Applications of PCR</h3>
+<ul>
+<li>Detection of specific microbial DNA targets</li>
+<li>Genetic mutation analysis</li>
+<li>Research on antimicrobial resistance genes</li>
+<li>Pathogen detection and molecular diagnosis</li>
+<li>Gene cloning and genetic research</li>
+</ul>
+
+<div class="manual">
+<h3>Basic PCR Workflow</h3>
+<ol>
+<li>Confirm the target sequence and select validated primers.</li>
+<li>Prepare the reaction using an appropriate PCR master mix and template.</li>
+<li>Include suitable positive, negative and no-template controls as required.</li>
+<li>Use a validated thermal cycling program for the primer and target system.</li>
+<li>Analyze the amplified product using an appropriate downstream method.</li>
+<li>Interpret the result alongside the controls and document the findings.</li>
+</ol>
+</div>
+
+<div class="note">
+<b>Important:</b> A missing PCR band does not automatically prove
+that the target gene is absent. DNA quality, inhibitors, primer
+specificity, reaction conditions and controls must also be evaluated.
+</div>
+</section>
+
+<!-- GEL -->
+<section class="card">
+<span class="tag">DNA Analysis</span>
+<h2>5. Agarose Gel Electrophoresis</h2>
+
+<p><b>Principle:</b> Agarose gel electrophoresis separates DNA
+fragments according to their size. DNA carries a negative charge
+and moves toward the positive electrode in an electric field.</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 250" xmlns="http://www.w3.org/2000/svg">
+<rect x="65" y="30" width="370" height="180" rx="8" fill="#dceafa" stroke="#7395b6" stroke-width="2"/>
+<g fill="#6b83a0">
+<rect x="100" y="42" width="25" height="10"/>
+<rect x="190" y="42" width="25" height="10"/>
+<rect x="280" y="42" width="25" height="10"/>
+<rect x="370" y="42" width="25" height="10"/>
+</g>
+<g fill="#28577d">
+<rect x="105" y="78" width="15" height="5"/>
+<rect x="105" y="105" width="15" height="5"/>
+<rect x="195" y="91" width="15" height="5"/>
+<rect x="195" y="137" width="15" height="5"/>
+<rect x="285" y="78" width="15" height="5"/>
+<rect x="285" y="105" width="15" height="5"/>
+<rect x="285" y="158" width="15" height="5"/>
+<rect x="375" y="105" width="15" height="5"/>
+</g>
+<g fill="#173e66" font-size="12">
+<text x="250" y="18" text-anchor="middle">Illustrative DNA band pattern</text>
+<text x="250" y="233" text-anchor="middle">DNA fragments migrate through the gel</text>
+</g>
+<text x="25" y="38" fill="#173e66" font-size="11">Wells</text>
+<text x="25" y="204" fill="#173e66" font-size="11">+</text>
+</svg>
+<p class="caption">Illustrative gel image; not an experimental result.</p>
+</div>
+
+<h3>Common materials</h3>
+<ul>
+<li>Agarose gel</li>
+<li>Electrophoresis buffer</li>
+<li>DNA samples</li>
+<li>DNA ladder or molecular size marker</li>
+<li>Appropriate DNA stain and visualization system</li>
+</ul>
+
+<h3>Applications</h3>
+<ul>
+<li>Checking PCR amplification products</li>
+<li>Estimating DNA fragment size</li>
+<li>Evaluating DNA integrity</li>
+<li>Analyzing restriction digestion products</li>
+</ul>
+
+<div class="manual">
+<h3>Basic User Guide</h3>
+<ol>
+<li>Prepare the gel using the validated laboratory procedure.</li>
+<li>Place the gel correctly in the electrophoresis chamber.</li>
+<li>Add the appropriate buffer and load the DNA ladder and samples.</li>
+<li>Connect the electrodes with the correct orientation.</li>
+<li>Run the gel using the validated settings.</li>
+<li>Visualize DNA bands using an appropriate imaging system.</li>
+<li>Compare sample bands with the DNA ladder and document the result.</li>
+</ol>
+</div>
+
+<div class="note">
+Use suitable eye and skin protection when handling DNA stains and
+visualization equipment. Follow the safety instructions for the
+specific stain and imaging system.
+</div>
+</section>
+
+<!-- RESTRICTION ENZYMES -->
+<section class="card">
+<span class="tag">Genetic Engineering</span>
+<h2>6. Restriction Enzymes</h2>
+
+<p>Restriction enzymes are proteins that recognize specific DNA
+sequences and cut DNA at or near those recognition sites.</p>
+
+<h3>Why are they important?</h3>
+<ul>
+<li>Construction of recombinant DNA</li>
+<li>Preparation of DNA fragments for cloning</li>
+<li>Restriction mapping</li>
+<li>Analysis of genetic variation</li>
+</ul>
+
+<p><b>Example:</b> EcoRI recognizes a specific DNA sequence and
+produces DNA fragments with characteristic ends.</p>
+
+<div class="note">
+Restriction enzymes are essential tools in genetic engineering,
+but their use requires compatible DNA, enzyme and reaction conditions.
+</div>
+</section>
+
+<!-- PLASMID AND CLONING -->
+<section class="card">
+<span class="tag">Recombinant DNA Technology</span>
+<h2>7. Plasmids and Molecular Cloning</h2>
+
+<p><b>Plasmids</b> are small, usually circular, double-stranded DNA
+molecules that replicate independently of chromosomal DNA in many
+bacteria.</p>
+
+<h3>Common plasmid features</h3>
+<ul>
+<li>Origin of replication (ori)</li>
+<li>Selectable marker</li>
+<li>Multiple cloning site (MCS)</li>
+<li>Inserted gene or DNA fragment</li>
+</ul>
+
+<h3>What is molecular cloning?</h3>
+<p>Molecular cloning is a collection of techniques used to insert
+a DNA fragment into a suitable vector and propagate or study that
+DNA in a host system.</p>
+
+<h3>Major stages</h3>
+<ol>
+<li>Selection of the target DNA and vector</li>
+<li>Preparation of compatible DNA ends or assembly components</li>
+<li>Joining the insert and vector</li>
+<li>Introduction into a suitable host system</li>
+<li>Screening and confirmation of the desired construct</li>
+</ol>
+
+<h3>Applications</h3>
+<ul>
+<li>Recombinant protein production</li>
+<li>Gene function studies</li>
+<li>Genetic engineering research</li>
+<li>Biopharmaceutical development</li>
+</ul>
+</section>
+
+<!-- SEQUENCING -->
+<section class="card">
+<span class="tag">Advanced Molecular Biology</span>
+<h2>8. DNA Sequencing</h2>
+
+<p>DNA sequencing determines the order of nucleotide bases
+(A, T, G and C) in a DNA molecule.</p>
+
+<h3>Important sequencing approaches</h3>
+<ul>
+<li><b>Sanger sequencing:</b> A widely used method for sequencing
+individual DNA fragments.</li>
+<li><b>Next-Generation Sequencing (NGS):</b> Enables parallel
+sequencing of many DNA fragments.</li>
+<li><b>Whole Genome Sequencing:</b> Aims to determine the sequence
+of an organism's entire genome.</li>
+</ul>
+
+<h3>Applications</h3>
+<ul>
+<li>Identification of genetic variants</li>
+<li>Microbial genome analysis</li>
+<li>Research on antimicrobial resistance determinants</li>
+<li>Genetic disease research</li>
+<li>Comparative genomics and evolutionary studies</li>
+</ul>
+</section>
+
+<!-- DIAGNOSTICS -->
+<section class="card">
+<span class="tag">Medical Biotechnology</span>
+<h2>9. Molecular Diagnostics</h2>
+
+<p>Molecular diagnostics uses DNA, RNA or related molecular
+markers to detect and investigate biological conditions.</p>
+
+<h3>Common approaches</h3>
+<ul>
+<li>PCR-based detection</li>
+<li>Real-time PCR (qPCR)</li>
+<li>Reverse transcription PCR (RT-PCR)</li>
+<li>Targeted sequencing</li>
+<li>Selected nucleic acid amplification tests</li>
+</ul>
+
+<h3>Clinical and research applications</h3>
+<ul>
+<li>Detection of infectious disease agents</li>
+<li>Identification of selected resistance genes</li>
+<li>Genetic variant detection</li>
+<li>Cancer biomarker research</li>
+<li>Monitoring gene expression</li>
+</ul>
+
+<div class="note">
+A molecular test result must be interpreted according to its
+validated purpose, controls, sample quality and clinical context.
+Detection of a gene does not always establish its expression
+or clinical significance.
+</div>
+</section>
+
+<!-- GENE EXPRESSION -->
+<section class="card">
+<span class="tag">Gene Regulation</span>
+<h2>10. Gene Expression and Regulation</h2>
+
+<p>Gene expression is the process by which information encoded in
+a gene is used to produce a functional RNA or protein product.</p>
+
+<h3>Important concepts</h3>
+<ul>
+<li><b>Promoter:</b> A DNA region involved in initiating transcription.</li>
+<li><b>Transcription factors:</b> Proteins that regulate transcription.</li>
+<li><b>Operon:</b> A group of genes regulated together, commonly described in bacteria.</li>
+<li><b>Epigenetics:</b> Changes in gene activity that do not require changes in the underlying DNA sequence.</li>
+<li><b>Gene silencing:</b> Reduction or suppression of gene expression.</li>
+</ul>
+
+<h3>Why does it matter?</h3>
+<p>Gene regulation helps explain how cells respond to environmental
+changes, control cellular functions and develop different
+characteristics despite sharing genetic information.</p>
+</section>
+
+<!-- TOOLS -->
+<section class="card">
+<span class="tag">Digital Tools</span>
+<h2>11. Important Molecular Biology Tools</h2>
+
+<table>
+<tr><th>Tool</th><th>Primary use</th></tr>
+<tr><td>NCBI BLAST</td><td>Comparing DNA or protein sequences</td></tr>
+<tr><td>NCBI GenBank</td><td>Accessing nucleotide sequence records</td></tr>
+<tr><td>Primer-BLAST</td><td>Primer design and specificity checking</td></tr>
+<tr><td>Benchling</td><td>Sequence analysis and molecular biology design</td></tr>
+<tr><td>SnapGene Viewer</td><td>Viewing plasmid maps and DNA sequences</td></tr>
+<tr><td>MEGA</td><td>Evolutionary and phylogenetic analysis</td></tr>
+</table>
+
+<p>These tools can support molecular research, sequence analysis
+and experimental planning.</p>
+</section>
+
+<!-- REFERENCES -->
+<section class="card">
+<h2>Further Learning & References</h2>
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/books/" target="_blank">NCBI Bookshelf – Molecular Biology Resources</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/" target="_blank">NCBI – National Center for Biotechnology Information</a></li>
+<li><a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" target="_blank">NCBI BLAST</a></li>
+<li><a href="https://www.addgene.org/mol-bio-reference/" target="_blank">Addgene – Molecular Biology Reference</a></li>
+<li><a href="https://www.neb.com/en-us/tools-and-resources" target="_blank">New England Biolabs – Tools & Resources</a></li>
+<li><a href="https://www.genome.gov/genetics-glossary" target="_blank">National Human Genome Research Institute – Genetics Glossary</a></li>
+</ul>
+</section>
+
+</div>
+
+<footer>
+<p>Maisha's Knowledge Portfolio | Molecular Biology Learning Hub</p>
+<p>Educational resource for students and early-career researchers.</p>
+<p>Always follow validated laboratory SOPs, manufacturer instructions and institutional biosafety guidance.</p>
+</footer>
+
+</body>
+</html>

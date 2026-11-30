@@ -1,0 +1,719 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Microbiology | Maisha's Knowledge Portfolio</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75CD498TE3"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-75CD498TE3');
+</script>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #263449;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #101d3a, #24547b);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+header h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+header p {
+  max-width: 750px;
+  margin: auto;
+  color: #dce8f5;
+}
+
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+nav a {
+  color: #244c75;
+  text-decoration: none;
+  margin: 0 11px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.section-title {
+  color: #183653;
+  font-size: 25px;
+  margin: 38px 0 17px;
+}
+
+.intro {
+  color: #56677c;
+  margin-bottom: 25px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(20,40,70,0.07);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #204d73;
+  margin-bottom: 9px;
+  font-size: 19px;
+}
+
+.card p {
+  color: #596a7e;
+  font-size: 14px;
+}
+
+.info-box {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin: 18px 0;
+  box-shadow: 0 3px 12px rgba(20,40,70,0.05);
+}
+
+.info-box h3 {
+  color: #204d73;
+  margin-bottom: 10px;
+}
+
+.info-box ul {
+  padding-left: 22px;
+}
+
+.info-box li {
+  margin-bottom: 7px;
+}
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.step {
+  background: #e8f0f8;
+  padding: 15px 10px;
+  text-align: center;
+  border-radius: 10px;
+  color: #214d72;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.step span {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin: 15px 0 25px;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #dce4ed;
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #e7eff7;
+  color: #204d73;
+}
+
+tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.note {
+  background: #fff7e7;
+  border-left: 4px solid #d6a33c;
+  padding: 16px;
+  border-radius: 7px;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+.caption {
+  font-size: 12px;
+  color: #78869a;
+  margin-top: 7px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e7eff7;
+  color: #28577d;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+footer {
+  background: #101d3a;
+  color: #dce5ef;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 45px;
+  font-size: 13px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+a {
+  color: #1d5b91;
+}
+
+@media(max-width: 600px) {
+  header h1 { font-size: 27px; }
+  .hero-image { height: 210px; }
+  .section-title { font-size: 22px; }
+  table { font-size: 12px; }
+  th, td { padding: 8px; }
+  nav a { display: inline-block; margin: 5px 7px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Medical Microbiology</h1>
+  <p>
+    Exploring clinical microorganisms, diagnostic microbiology,
+    laboratory techniques, culture methods and antimicrobial resistance.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="learning.html">Learning Hub</a>
+  <a href="research-projects.html">Research</a>
+</nav>
+
+<main class="container">
+
+<p class="intro">
+  Medical microbiology focuses on microorganisms associated with human
+  infections and the laboratory methods used to investigate them.
+  This learning section brings together important concepts from clinical
+  specimen processing, microscopy, bacterial culture, identification
+  and antimicrobial susceptibility testing.
+</p>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Common_Bacterial_Culture_Media.jpg"
+alt="Blood agar, MacConkey, chocolate and CLED culture media">
+
+<p class="caption">
+  Common bacterial culture media.
+  Image: <a href="https://commons.wikimedia.org/wiki/File:Common_Bacterial_Culture_Media.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<h2 class="section-title">01. The Clinical Microbiology Workflow</h2>
+
+<p>
+  A clinical microbiology investigation follows a series of steps.
+  Accurate results depend on specimen quality, appropriate laboratory
+  methods and careful interpretation.
+</p>
+
+<div class="workflow">
+  <div class="step"><span>🧪</span>Specimen Reception</div>
+  <div class="step"><span>🔬</span>Microscopy</div>
+  <div class="step"><span>🧫</span>Culture & Isolation</div>
+  <div class="step"><span>🦠</span>Identification</div>
+  <div class="step"><span>💊</span>AST</div>
+  <div class="step"><span>📋</span>Reporting</div>
+</div>
+
+<div class="info-box">
+  <h3>Important preliminary checks</h3>
+  <ul>
+    <li>Verify patient and specimen identification.</li>
+    <li>Check specimen type, collection container, volume and condition.</li>
+    <li>Assess specimen quality and possible contamination.</li>
+    <li>Check transport conditions and collection time.</li>
+    <li>Follow the laboratory's specimen acceptance and rejection criteria.</li>
+  </ul>
+</div>
+
+<h2 class="section-title">02. Specimen-wise Medical Microbiology</h2>
+
+<p class="intro">
+  Different clinical specimens require different approaches.
+  The organisms recovered and their clinical significance depend on
+  the source of the specimen and the patient's condition.
+</p>
+
+<div class="card-grid">
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ideal_smear_of_Sputum.jpg"
+alt="Sputum specimen microscopy">
+<div class="card-content">
+<span class="tag">Respiratory Microbiology</span>
+<h3>Sputum</h3>
+<p>
+Used to investigate lower respiratory tract infections.
+Microscopy may assess inflammatory cells, epithelial cells and bacterial
+morphology. Culture findings must be interpreted with specimen quality
+and possible upper respiratory contamination in mind.
+</p>
+<p><b>Common organisms:</b> Streptococcus pneumoniae, Haemophilus influenzae,
+Pseudomonas aeruginosa and Klebsiella pneumoniae.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pus_cells.jpg"
+alt="Pus cells under microscope">
+<div class="card-content">
+<span class="tag">Wound Microbiology</span>
+<h3>Pus & Wound Specimens</h3>
+<p>
+Used in the investigation of wound infections and abscesses.
+Direct microscopy can reveal pus cells and bacterial morphology.
+Deep tissue or aspirate specimens are often more informative than
+superficial swabs.
+</p>
+<p><b>Possible organisms:</b> Staphylococcus aureus, Streptococcus spp.
+and Gram-negative bacilli.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gram_stain_01.jpg"
+alt="Gram-positive cocci and Gram-negative bacilli">
+<div class="card-content">
+<span class="tag">Sterile Body Fluids</span>
+<h3>CSF & Pleural Fluid</h3>
+<p>
+Cerebrospinal fluid (CSF) and pleural fluid are normally sterile.
+Microorganisms recovered from these specimens may be clinically
+significant and require urgent evaluation.
+</p>
+<p><b>Important organisms:</b> Streptococcus pneumoniae, Neisseria
+meningitidis and other organisms depending on the clinical context.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Escherichia_coli_growth_on_MacConkey_agar.jpg"
+alt="Bacterial growth on MacConkey agar">
+<div class="card-content">
+<span class="tag">Urinary Microbiology</span>
+<h3>Urine & Catheter Urine</h3>
+<p>
+Urine culture helps investigate urinary tract infections.
+Colony count, organism identity, specimen collection method and
+clinical symptoms all contribute to interpretation.
+Catheter-associated specimens require particular care when
+distinguishing infection from colonization.
+</p>
+<p><b>Common organisms:</b> Escherichia coli, Klebsiella spp.,
+Proteus spp. and Enterococcus spp.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Blood_culture_bottles.jpg"
+alt="Blood culture bottles">
+<div class="card-content">
+<span class="tag">Bloodstream Infection</span>
+<h3>Blood Culture</h3>
+<p>
+Blood culture is used to investigate bloodstream infections.
+When a culture bottle becomes positive, Gram staining, communication
+of critical findings, subculture, identification and AST follow
+the validated laboratory workflow.
+</p>
+<p><b>Important consideration:</b> Contamination must be distinguished
+from clinically significant bloodstream infection.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gram_Negative_Rods_in_Sputum_Gram_Staining.jpg"
+alt="Gram-negative rods under microscopy">
+<div class="card-content">
+<span class="tag">Respiratory Microbiology</span>
+<h3>Tracheal Aspirate</h3>
+<p>
+Used in patients with lower respiratory tract infections,
+including those receiving respiratory support.
+Results must be interpreted with clinical findings because
+airway colonization may occur.
+</p>
+<p><b>Possible organisms:</b> Pseudomonas aeruginosa, Acinetobacter
+baumannii and Klebsiella pneumoniae.</p>
+</div>
+</div>
+
+</div>
+
+<h2 class="section-title">03. Gram Staining & Microscopy</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Gram_stain_01.jpg"
+alt="Gram stain showing purple Gram-positive cocci and pink Gram-negative rods">
+
+<p class="caption">
+  Gram stain showing Gram-positive cocci and Gram-negative bacilli.
+  Image: <a href="https://commons.wikimedia.org/wiki/File:Gram_stain_01.jpg" target="_blank">Wikimedia Commons</a>.
+</p>
+
+<div class="info-box">
+<h3>Understanding Gram staining</h3>
+<ul>
+  <li><b>Gram-positive bacteria:</b> Usually appear purple or violet.</li>
+  <li><b>Gram-negative bacteria:</b> Usually appear pink or red.</li>
+  <li><b>Cocci:</b> Spherical bacterial forms.</li>
+  <li><b>Bacilli:</b> Rod-shaped bacterial forms.</li>
+  <li><b>Arrangement:</b> May include clusters, pairs, chains or individual cells.</li>
+</ul>
+<p>
+  Gram staining provides an early morphological clue. It does not,
+  by itself, confirm the species of an organism.
+</p>
+</div>
+
+<h2 class="section-title">04. Culture Media & Their Uses</h2>
+
+<img class="hero-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Common_Bacterial_Culture_Media.jpg"
+alt="Common bacterial culture media">
+
+<table>
+<thead>
+<tr>
+<th>Culture Medium</th>
+<th>Main Purpose</th>
+<th>Important Observation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blood Agar</td>
+<td>Supports growth of many bacteria</td>
+<td>Haemolysis patterns: alpha, beta or gamma</td>
+</tr>
+<tr>
+<td>MacConkey Agar</td>
+<td>Selective and differential medium for many Gram-negative bacteria</td>
+<td>Lactose fermenters are generally pink; non-fermenters are colourless</td>
+</tr>
+<tr>
+<td>Chocolate Agar</td>
+<td>Supports fastidious organisms</td>
+<td>Useful for organisms such as Haemophilus and Neisseria</td>
+</tr>
+<tr>
+<td>CLED Agar</td>
+<td>Commonly used for urine culture</td>
+<td>Helps differentiate lactose fermenters and non-fermenters</td>
+</tr>
+<tr>
+<td>Chromogenic UTI Agar</td>
+<td>Helps differentiate common urinary isolates</td>
+<td>Colony colours depend on the medium and organism</td>
+</tr>
+</tbody>
+</table>
+
+<div class="note">
+  Remember: Colony colour and morphology are presumptive clues.
+  Final identification requires appropriate confirmatory methods.
+</div>
+
+<h2 class="section-title">05. Important Biochemical Tests</h2>
+
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>What it Detects</th>
+<th>Typical Positive Reaction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Catalase</td>
+<td>Catalase enzyme</td>
+<td>Bubble formation after hydrogen peroxide</td>
+</tr>
+<tr>
+<td>Coagulase</td>
+<td>Coagulase activity</td>
+<td>Clot formation in the appropriate test</td>
+</tr>
+<tr>
+<td>Oxidase</td>
+<td>Cytochrome c oxidase</td>
+<td>Rapid purple colour development</td>
+</tr>
+<tr>
+<td>Indole</td>
+<td>Ability to produce indole from tryptophan</td>
+<td>Red ring with an appropriate reagent</td>
+</tr>
+<tr>
+<td>Urease</td>
+<td>Urea hydrolysis</td>
+<td>Pink colour in a positive reaction</td>
+</tr>
+<tr>
+<td>Citrate</td>
+<td>Citrate utilization</td>
+<td>Growth with blue colour in Simmons citrate agar</td>
+</tr>
+<tr>
+<td>Motility</td>
+<td>Ability to move</td>
+<td>Diffuse growth away from the stab line</td>
+</tr>
+<tr>
+<td>TSI</td>
+<td>Sugar fermentation, gas and H₂S production</td>
+<td>Different slant/butt reactions; blackening indicates H₂S</td>
+</tr>
+</tbody>
+</table>
+
+<h2 class="section-title">06. Important Bacterial Organisms</h2>
+
+<div class="info-box">
+<h3>Staphylococcus aureus</h3>
+<ul>
+<li>Gram-positive cocci, commonly in clusters.</li>
+<li>Catalase-positive.</li>
+<li>Coagulase-positive in typical strains.</li>
+<li>May cause skin, wound, bloodstream and other infections.</li>
+</ul>
+</div>
+
+<div class="info-box">
+<h3>Enterococcus spp.</h3>
+<ul>
+<li>Gram-positive cocci, often in pairs or short chains.</li>
+<li>Commonly bile-esculin positive.</li>
+<li>PYR-positive in typical Enterococcus isolates.</li>
+<li>Some strains show vancomycin resistance (VRE).</li>
+</ul>
+</div>
+
+<div class="info-box">
+<h3>Pseudomonas aeruginosa</h3>
+<ul>
+<li>Gram-negative bacillus.</li>
+<li>Oxidase-positive and typically non-lactose fermenting.</li>
+<li>Motile and may produce characteristic pigments.</li>
+<li>Important opportunistic pathogen in healthcare settings.</li>
+</ul>
+</div>
+
+<div class="info-box">
+<h3>Escherichia coli</h3>
+<ul>
+<li>Gram-negative bacillus.</li>
+<li>Commonly lactose-fermenting on MacConkey agar.</li>
+<li>Typically indole-positive.</li>
+<li>A major cause of urinary tract infections.</li>
+</ul>
+</div>
+
+<div class="info-box">
+<h3>Klebsiella pneumoniae</h3>
+<ul>
+<li>Gram-negative bacillus.</li>
+<li>Typically lactose-fermenting with mucoid colonies.</li>
+<li>Non-motile and commonly urease-positive.</li>
+<li>Can cause respiratory and urinary infections.</li>
+</ul>
+</div>
+
+<h2 class="section-title">07. Blood Culture: Basic Workflow</h2>
+
+<div class="info-box">
+<h3>From collection to reporting</h3>
+<div class="workflow">
+<div class="step"><span>🩸</span>Blood Collection</div>
+<div class="step"><span>🧴</span>Culture Bottle</div>
+<div class="step"><span>⏱️</span>Incubation & Detection</div>
+<div class="step"><span>🔬</span>Positive Bottle Gram Stain</div>
+<div class="step"><span>🧫</span>Subculture</div>
+<div class="step"><span>🦠</span>Identification & AST</div>
+</div>
+<p style="margin-top:16px;">
+  Automated blood culture systems monitor bottles for microbial growth
+  using changes associated with microbial metabolism. A positive signal
+  requires appropriate laboratory evaluation and communication.
+</p>
+</div>
+
+<div class="note">
+  Blood culture quality depends heavily on proper aseptic collection,
+  adequate blood volume, appropriate bottle selection and timely transport.
+  Collection and processing must follow institutional protocols.
+</div>
+
+<h2 class="section-title">08. Antimicrobial Susceptibility Testing (AST)</h2>
+
+<div class="info-box">
+<h3>Why is AST important?</h3>
+<p>
+AST helps determine how an isolated microorganism responds to selected
+antimicrobial agents. It supports appropriate treatment decisions and
+antimicrobial resistance surveillance.
+</p>
+<ul>
+<li><b>Disc diffusion:</b> Measures inhibition zone diameters around antibiotic discs.</li>
+<li><b>MIC:</b> Minimum inhibitory concentration; the lowest concentration
+that inhibits visible growth under defined test conditions.</li>
+<li><b>Interpretation:</b> Susceptible, intermediate or resistant categories
+depend on the applicable standard and organism-drug combination.</li>
+</ul>
+</div>
+
+<div class="note">
+  AST results must be interpreted using the current applicable CLSI or
+  EUCAST standard, including the correct organism, drug, method and
+  breakpoint version. Do not apply one universal zone diameter to all bacteria.
+</div>
+
+<h2 class="section-title">09. Important Concepts in Clinical Interpretation</h2>
+
+<div class="info-box">
+<h3>Contamination</h3>
+<p>
+Microorganisms enter a specimen during collection, handling or processing
+and do not necessarily represent infection in the patient.
+</p>
+</div>
+
+<div class="info-box">
+<h3>Colonization</h3>
+<p>
+Microorganisms are present on or in the body without necessarily causing
+tissue damage or clinical infection.
+</p>
+</div>
+
+<div class="info-box">
+<h3>Infection</h3>
+<p>
+Microorganisms invade or multiply in the host and cause a biological
+response, with or without obvious clinical symptoms.
+</p>
+</div>
+
+<h2 class="section-title">10. Laboratory Safety & Quality Control</h2>
+
+<div class="info-box">
+<ul>
+<li>Use appropriate PPE and follow hand hygiene practices.</li>
+<li>Apply standard precautions to all clinical specimens.</li>
+<li>Use a biological safety cabinet when required by the risk assessment and SOP.</li>
+<li>Follow validated procedures for specimen handling and waste disposal.</li>
+<li>Use appropriate quality-control strains and documented QC procedures.</li>
+<li>Report critical results promptly through authorized laboratory channels.</li>
+<li>Never interpret or release results beyond your training and authorization.</li>
+</ul>
+</div>
+
+<h2 class="section-title">Further Learning & References</h2>
+
+<div class="info-box">
+<ul>
+<li><a href="https://www.cdc.gov/lab-training/" target="_blank">CDC Laboratory Training</a></li>
+<li><a href="https://clsi.org/" target="_blank">Clinical and Laboratory Standards Institute (CLSI)</a></li>
+<li><a href="https://www.eucast.org/" target="_blank">EUCAST – Antimicrobial Susceptibility Testing</a></li>
+<li><a href="https://www.who.int/teams/integrated-health-services/infection-prevention-control" target="_blank">WHO – Infection Prevention and Control</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/Category:Gram_stains" target="_blank">Wikimedia Commons – Gram Stain Images</a></li>
+</ul>
+</div>
+
+<p class="caption">
+  Educational content prepared for general learning and revision.
+  Images are linked to Wikimedia Commons; please check individual image
+  licensing and attribution requirements before reuse.
+</p>
+
+</main>
+
+<footer>
+<p>© 2026 Maisha's Knowledge Portfolio</p>
+<p>Medical Microbiology • Clinical Diagnostics • Continuous Learning</p>
+<p><a href="learning.html">← Back to Learning Hub</a></p>
+</footer>
+
+</body>
+</html>

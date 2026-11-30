@@ -4,281 +4,278 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore biotechnology, medical microbiology, laboratory techniques and scientific knowledge.">
 <title>Learning Hub | Maisha's Knowledge Portfolio</title>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-75CD498TE3"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-75CD498TE3');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-75CD498TE3');
 </script>
 
 <style>
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #263247;
-  line-height: 1.6;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #263449;
+    line-height: 1.6;
 }
 
 header {
-  background: linear-gradient(135deg, #102a43, #24527a);
-  color: white;
-  text-align: center;
-  padding: 55px 20px;
+    background: linear-gradient(135deg, #101d3b, #245b83);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
 }
 
 header h1 {
-  font-size: 34px;
-  margin: 0 0 10px;
+    font-size: 32px;
+    margin: 0;
 }
 
 header p {
-  max-width: 600px;
-  margin: auto;
-  color: #dce8f3;
-  font-size: 15px;
+    max-width: 700px;
+    margin: 12px auto 0;
+    color: #e1eaf5;
 }
 
 nav {
-  text-align: center;
-  padding: 18px;
+    background: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 nav a {
-  text-decoration: none;
-  color: #24527a;
-  font-weight: bold;
+    color: #173d60;
+    text-decoration: none;
+    margin: 7px 12px;
+    display: inline-block;
+    font-weight: bold;
 }
 
 .container {
-  max-width: 1050px;
-  margin: 30px auto;
-  padding: 0 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 18px;
 }
 
 .intro {
-  text-align: center;
-  margin-bottom: 35px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(20,45,75,0.06);
 }
 
 .intro h2 {
-  color: #173b5e;
-  font-size: 25px;
+    color: #173d60;
+    margin-top: 0;
 }
 
-.intro p {
-  color: #64748b;
-  max-width: 650px;
-  margin: auto;
+.section-title {
+    color: #173d60;
+    text-align: center;
+    margin: 35px 0 22px;
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
 }
 
 .card {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  background: white;
-  padding: 25px;
-  border-radius: 14px;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
-  transition: 0.25s;
+    display: block;
+    background: white;
+    text-decoration: none;
+    color: #263449;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(20,45,75,0.07);
+    border: 1px solid #e8edf4;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 22px rgba(0,0,0,0.09);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(20,45,75,0.12);
 }
 
 .icon {
-  font-size: 32px;
-  margin-bottom: 12px;
+    font-size: 38px;
+    margin-bottom: 12px;
 }
 
 .card h3 {
-  color: #173b5e;
-  margin: 0 0 8px;
-  font-size: 19px;
+    color: #245b83;
+    margin: 0 0 10px;
+    font-size: 20px;
 }
 
 .card p {
-  color: #64748b;
-  font-size: 14px;
-  margin: 0 0 14px;
+    font-size: 14px;
+    color: #5c6878;
+    min-height: 90px;
 }
 
 .explore {
-  color: #2d668f;
-  font-size: 13px;
-  font-weight: bold;
+    color: #1768a5;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 .note {
-  background: #eaf1f8;
-  border-radius: 12px;
-  padding: 20px;
-  margin-top: 35px;
-  text-align: center;
-}
-
-.note h3 {
-  color: #173b5e;
-  margin-top: 0;
-}
-
-.note p {
-  color: #526579;
-  font-size: 14px;
+    background: #eaf2f9;
+    border-left: 4px solid #245b83;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 35px;
 }
 
 footer {
-  text-align: center;
-  padding: 25px;
-  color: #64748b;
-  font-size: 13px;
-  margin-top: 35px;
+    background: #101d3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
 }
 
-@media (min-width: 750px) {
-  .grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
+footer p {
+    margin: 5px;
 }
 
-@media (max-width: 420px) {
-  header h1 {
-    font-size: 28px;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
-  }
-}
 </style>
 </head>
 
 <body>
 
 <header>
-  <h1>Learning Hub</h1>
-  <p>Explore scientific concepts, laboratory techniques, medical microbiology and the fascinating world of biotechnology.</p>
+    <h1>My Learning Hub</h1>
+    <p>
+        Explore scientific knowledge, laboratory techniques,
+        biotechnology, molecular biology and emerging discoveries.
+    </p>
 </header>
 
 <nav>
-  <a href="index.html">← Back to Home</a>
+    <a href="index.html">Home</a>
+    <a href="research-projects.html">Research</a>
+    <a href="learning.html">Learning Hub</a>
+    <a href="science-news.html">Science News</a>
 </nav>
 
-<main class="container">
+<div class="container">
 
-  <div class="intro">
-    <h2>Explore Knowledge</h2>
+<section class="intro">
+    <h2>Welcome to the Learning Hub</h2>
     <p>
-      A growing collection of learning materials, practical laboratory knowledge,
-      scientific tools and interesting discoveries.
+        This is a collection of educational resources covering
+        different areas of biotechnology and biological sciences.
+        Each section introduces important concepts, laboratory
+        practices, scientific tools and useful learning resources.
     </p>
-  </div>
+    <p>
+        Whether you are a biotechnology student, researcher or
+        science enthusiast, explore the topics and expand your
+        scientific knowledge.
+    </p>
+</section>
 
-  <div class="grid">
+<h2 class="section-title">Explore Learning Categories</h2>
 
-    <a href="medical-microbiology.html" class="card">
-      
+<div class="grid">
+
+<a href="medical-microbiology.html" class="card">
+    <div class="icon">🦠</div>
+    <h3>Medical Microbiology</h3>
+    <p>
+        Explore clinically important microorganisms, bacterial
+        identification, culture characteristics, antimicrobial
+        resistance, diagnostic tests and clinical microbiology.
+    </p>
+    <span class="explore">Explore Medical Microbiology →</span>
+</a>
+
 <a href="lab-techniques.html" class="card">
-  <div class="icon">🔬</div>
-  <h3>Laboratory Techniques</h3>
-  <p>Explore essential microbiological and molecular biology techniques, laboratory procedures, instruments and practical concepts.</p>
-  <span class="explore">Explore Techniques →</span>
+    <div class="icon">🧪</div>
+    <h3>Laboratory Techniques</h3>
+    <p>
+        Learn about specimen collection, media preparation,
+        aseptic techniques, bacterial culture, Gram staining,
+        biochemical tests, AST, DNA extraction and PCR.
+    </p>
+    <span class="explore">Explore Laboratory Techniques →</span>
 </a>
-      <div class="icon">🦠
-      
-<a href="science-news.html" class="card">
-  <div class="icon">📰</div>
-  <h3>Latest Science & Technology Updates</h3>
-  <p>Explore recent discoveries, scientific breakthroughs, genetic developments and emerging technologies from trusted sources.</p>
-  <span class="explore">Read Latest Updates →</span>
-</a>
+
 <a href="instruments-tools.html" class="card">
-  <div class="icon">🔬</div>
-  <h3>Instruments & Tools</h3>
-  <p>Explore essential medical microbiology laboratory instruments, their functions, components and beginner-friendly user manuals.</p>
-  <span class="explore">Explore Instruments →</span>
+    <div class="icon">🔬</div>
+    <h3>Instruments & Tools</h3>
+    <p>
+        Understand laboratory instruments, their working
+        principles, major components, applications and safety
+        precautions in microbiology and biotechnology laboratories.
+    </p>
+    <span class="explore">Explore Instruments & Tools →</span>
 </a>
-        
+
 <a href="molecular-biology.html" class="card">
-  <div class="icon">🧬</div>
-  <h3>Molecular Biology</h3>
-  <p>Explore DNA, RNA, gene expression, PCR, DNA extraction, molecular diagnostics, genetic engineering and advanced molecular biology concepts.</p>
-  <span class="explore">Explore Molecular Biology →</span>
+    <div class="icon">🧬</div>
+    <h3>Molecular Biology</h3>
+    <p>
+        Explore DNA, RNA, gene expression, PCR, DNA extraction,
+        gel electrophoresis, molecular diagnostics, genetic
+        engineering and molecular research.
+    </p>
+    <span class="explore">Explore Molecular Biology →</span>
+</a>
+
+<a href="bioinformatics.html" class="card">
+    <div class="icon">💻</div>
+    <h3>Bioinformatics & Software</h3>
+    <p>
+        Learn NCBI sequence retrieval, BLAST, multiple sequence
+        alignment, phylogenetic trees, protein analysis,
+        AlphaFold, molecular docking and PubMed research.
+    </p>
+    <span class="explore">Explore Bioinformatics →</span>
+</a>
+
+<a href="science-news.html" class="card">
+    <div class="icon">🌍</div>
+    <h3>Science Facts & Discoveries</h3>
+    <p>
+        Discover recent scientific developments, new genetic
+        findings, biotechnology innovations and emerging
+        technologies with references to original sources.
+    </p>
+    <span class="explore">Explore Science Discoveries →</span>
 </a>
 
 </div>
-      <h3>Medical Microbiology</h3>
-      <p>Explore pathogenic microorganisms, infectious diseases, diagnostic microbiology and antimicrobial resistance.</p>
-      <span class="explore">Explore Topics →</span>
-    </a>
 
-    <a href="lab-techniques.html" class="card">
-      <div class="icon">🧪</div>
-      <h3>Laboratory Techniques</h3>
-      <p>Learn about bacterial culture, staining, biochemical tests, DNA extraction and laboratory procedures.</p>
-      <span class="explore">Explore Techniques →</span>
-    </a>
-
-    <a href="instruments.html" class="card">
-      <div class="icon">🔬</div>
-      <h3>Instruments & Tools</h3>
-      <p>Discover laboratory equipment, their working principles, functions and applications.</p>
-      <span class="explore">Explore Instruments →</span>
-    </a>
-
-    <a href="molecular-biology.html" class="card">
-      <div class="icon">🧬</div>
-      <h3>Molecular Biology</h3>
-      <p>Understand DNA, RNA, genes, PCR, gene expression and molecular techniques.</p>
-      <span class="explore">Explore Concepts →</span>
-    </a>
-
-    <a href="bioinformatics.html" class="card">
-      <div class="icon">💻</div>
-      <h3>Bioinformatics & Software</h3>
-      <p>Explore biological databases, sequence analysis tools and useful scientific software.</p>
-      <span class="explore">Explore Tools →</span>
-    </a>
-
-    <a href="science-facts.html" class="card">
-      <div class="icon">💡</div>
-      <h3>Science Facts & Discoveries</h3>
-      <p>Discover fascinating facts, scientific explanations and interesting developments in life sciences.</p>
-      <span class="explore">Discover More →</span>
-    </a>
-
-  </div>
-
-  <div class="note">
-    <h3>Curiosity Leads to Discovery</h3>
+<div class="note">
+    <strong>Learning Tip:</strong>
     <p>
-      This learning space will continue to grow with new scientific topics,
-      practical knowledge and educational resources.
+        Read the concepts, explore the linked resources and
+        connect theoretical knowledge with laboratory practice.
+        Always follow institutional SOPs and appropriate safety
+        guidelines when performing laboratory procedures.
     </p>
-  </div>
+</div>
 
-</main>
+</div>
 
 <footer>
-  © 2026 Maisha's Knowledge Portfolio | Learning Hub
+    <p><strong>Maisha's Knowledge Portfolio</strong></p>
+    <p>Biotechnology | Molecular Biology | Research | Scientific Learning</p>
 </footer>
 
 </body>

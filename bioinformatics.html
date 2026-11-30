@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bioinformatics & Software | Maisha's Knowledge Portfolio</title>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-75CD498TE3"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-75CD498TE3');
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6fb;
+ color:#263445;
+ line-height:1.75;
+}
+header{
+ background:linear-gradient(135deg,#101d3b,#28577d);
+ color:white;
+ text-align:center;
+ padding:48px 20px;
+}
+header h1{font-size:29px;margin:0}
+header p{max-width:750px;margin:12px auto;color:#e1eaf5}
+nav{
+ background:white;
+ padding:14px;
+ text-align:center;
+ box-shadow:0 2px 8px #00000010;
+}
+nav a{color:#174b78;text-decoration:none;font-weight:bold}
+.container{max-width:950px;margin:28px auto;padding:0 16px}
+.card{
+ background:white;
+ padding:23px;
+ border-radius:14px;
+ margin-bottom:22px;
+ box-shadow:0 3px 14px #1b355010;
+}
+h2{color:#173e66;margin-top:0}
+h3{color:#245b83}
+.tag{
+ display:inline-block;
+ background:#e8f1fa;
+ color:#24527a;
+ padding:4px 11px;
+ border-radius:20px;
+ font-size:12px;
+ font-weight:bold;
+}
+.tool{
+ background:#f5f8fc;
+ border-radius:10px;
+ padding:15px;
+ margin:12px 0;
+ border-left:4px solid #3977a8;
+}
+.tool a{font-weight:bold;color:#17669b}
+.steps{
+ background:#f5f8fc;
+ padding:14px 18px;
+ border-radius:9px;
+ margin-top:12px;
+}
+.note{
+ background:#fff6e5;
+ border-left:4px solid #d89a28;
+ padding:13px 16px;
+ border-radius:8px;
+ margin-top:14px;
+}
+.diagram{
+ background:#f5f8fc;
+ border-radius:12px;
+ padding:15px;
+ text-align:center;
+ margin:16px 0;
+ overflow:hidden;
+}
+.diagram svg{width:100%;max-width:550px;height:auto}
+.caption{font-size:13px;color:#687789}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+td,th{border:1px solid #dce4ed;padding:10px;text-align:left}
+th{background:#eaf1f8;color:#173e66}
+footer{text-align:center;padding:25px;color:#718096;font-size:13px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bioinformatics & Software</h1>
+<p>A practical learning guide to biological sequence analysis, evolutionary relationships, protein structures, molecular docking and scientific literature research.</p>
+</header>
+
+<nav>
+<a href="learning.html">← Back to Learning Hub</a>
+</nav>
+
+<div class="container">
+
+<section class="card">
+<h2>Introduction to Bioinformatics</h2>
+<p>
+Bioinformatics combines biology, computer science, mathematics
+and statistics to analyze biological data.
+</p>
+<p>
+It is widely used in molecular biology, genetics, microbiology,
+genomics, proteomics, drug discovery and medical biotechnology.
+</p>
+<p>
+This learning section introduces important databases, online
+platforms and software used in biological research.
+</p>
+</section>
+
+<!-- NCBI -->
+<section class="card">
+<span class="tag">Biological Databases</span>
+<h2>1. NCBI: Finding and Downloading DNA Sequences</h2>
+
+<p>
+The National Center for Biotechnology Information (NCBI) provides
+access to nucleotide sequences, protein sequences, genomes,
+scientific literature and other biological resources.
+</p>
+
+<div class="tool">
+<h3>Important NCBI Resources</h3>
+<p><a href="https://www.ncbi.nlm.nih.gov/" target="_blank">NCBI Homepage</a></p>
+<p><a href="https://www.ncbi.nlm.nih.gov/nuccore/" target="_blank">Nucleotide Database</a> – DNA and RNA sequences.</p>
+<p><a href="https://www.ncbi.nlm.nih.gov/protein/" target="_blank">Protein Database</a> – Protein sequence records.</p>
+<p><a href="https://www.ncbi.nlm.nih.gov/genome/" target="_blank">Genome Database</a> – Genome information.</p>
+<p><a href="https://www.ncbi.nlm.nih.gov/sra/" target="_blank">Sequence Read Archive (SRA)</a> – Sequencing data.</p>
+</div>
+
+<h3>Basic User Guide: Downloading a DNA Sequence</h3>
+<div class="steps">
+<ol>
+<li>Open the NCBI Nucleotide database.</li>
+<li>Enter the organism name, gene name or accession number in the search box.</li>
+<li>Review the search results and select the appropriate record.</li>
+<li>Check the organism, gene description, sequence length and accession number.</li>
+<li>Open the FASTA option to view the nucleotide sequence.</li>
+<li>Use the download or send-to option to save the sequence in FASTA format.</li>
+</ol>
+</div>
+
+<p><b>What is FASTA?</b> FASTA is a widely used text format for
+storing nucleotide or protein sequences.</p>
+
+<div class="note">
+Always verify the organism, gene, accession number and sequence
+completeness before using a sequence in research.
+</div>
+</section>
+
+<!-- BLAST -->
+<section class="card">
+<span class="tag">Sequence Similarity</span>
+<h2>2. NCBI BLAST: Identifying Similar Sequences</h2>
+
+<p>
+BLAST (Basic Local Alignment Search Tool) compares a query DNA
+or protein sequence against sequences in a selected database.
+</p>
+
+<div class="tool">
+<a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" target="_blank">Open NCBI BLAST</a>
+<p><b>BLASTn:</b> Compares nucleotide sequences.</p>
+<p><b>BLASTp:</b> Compares protein sequences.</p>
+<p><b>BLASTx:</b> Translates a nucleotide query and compares it against protein sequences.</p>
+<p><b>tBLASTn:</b> Compares a protein query against translated nucleotide databases.</p>
+</div>
+
+<h3>Basic User Guide: BLASTn</h3>
+<div class="steps">
+<ol>
+<li>Open NCBI BLAST and select nucleotide BLAST.</li>
+<li>Paste your DNA sequence in FASTA format.</li>
+<li>Select an appropriate database and organism filter if needed.</li>
+<li>Submit the search.</li>
+<li>Review the results table and sequence alignments.</li>
+<li>Examine query coverage, percentage identity, E-value and accession details.</li>
+</ol>
+</div>
+
+<h3>Understanding BLAST Results</h3>
+<table>
+<tr><th>Parameter</th><th>Meaning</th></tr>
+<tr><td>Percentage identity</td><td>Proportion of identical positions in the reported alignment.</td></tr>
+<tr><td>Query coverage</td><td>How much of the query sequence is covered by the alignment.</td></tr>
+<tr><td>E-value</td><td>Expected number of chance matches of similar quality.</td></tr>
+<tr><td>Bit score</td><td>Alignment score; higher scores generally indicate stronger alignments.</td></tr>
+</table>
+
+<div class="note">
+A high percentage identity does not automatically prove that
+two organisms are closely related. Consider alignment coverage,
+sequence quality, gene selection and evolutionary context.
+</div>
+</section>
+
+<!-- ALIGNMENT -->
+<section class="card">
+<span class="tag">Sequence Analysis</span>
+<h2>3. Multiple Sequence Alignment</h2>
+
+<p>
+Multiple Sequence Alignment (MSA) arranges three or more DNA
+or protein sequences to identify conserved regions, substitutions,
+insertions and deletions.
+</p>
+
+<div class="tool">
+<h3>Useful Platforms</h3>
+<p><a href="https://www.ebi.ac.uk/jdispatcher/msa/clustalo" target="_blank">Clustal Omega</a> – Multiple sequence alignment.</p>
+<p><a href="https://mafft.cbrc.jp/alignment/server/" target="_blank">MAFFT</a> – Multiple sequence alignment.</p>
+<p><a href="https://www.ebi.ac.uk/jdispatcher/msa/muscle" target="_blank">MUSCLE</a> – Sequence alignment.</p>
+</div>
+
+<h3>Basic User Guide</h3>
+<div class="steps">
+<ol>
+<li>Collect homologous DNA or protein sequences in FASTA format.</li>
+<li>Open Clustal Omega.</li>
+<li>Paste or upload the sequences.</li>
+<li>Select the appropriate sequence type.</li>
+<li>Run the alignment.</li>
+<li>Inspect conserved positions, mismatches and gaps.</li>
+<li>Download the alignment for further analysis.</li>
+</ol>
+</div>
+
+<h3>What can you learn?</h3>
+<ul>
+<li>Which regions are conserved?</li>
+<li>Where do mutations occur?</li>
+<li>How similar are the selected sequences?</li>
+<li>Which regions may be useful for primer or marker selection?</li>
+</ul>
+</section>
+
+<!-- PHYLOGENETIC TREE -->
+<section class="card">
+<span class="tag">Evolutionary Analysis</span>
+<h2>4. Phylogenetic Tree Construction</h2>
+
+<p>
+A phylogenetic tree is a branching diagram representing
+hypothesized evolutionary relationships among organisms,
+genes or protein sequences.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#3977a8" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M45 130 H130"/>
+<path d="M130 65 V195"/>
+<path d="M130 65 H230"/>
+<path d="M130 130 H205"/>
+<path d="M205 100 V160"/>
+<path d="M205 100 H300"/>
+<path d="M205 160 H300"/>
+<path d="M130 195 H230"/>
+</g>
+<g stroke="#38845a" stroke-width="3" fill="none">
+<path d="M300 100 H390"/>
+<path d="M300 160 H390"/>
+<path d="M230 65 H390"/>
+<path d="M230 195 H390"/>
+</g>
+<g fill="#173e66" font-size="13">
+<text x="395" y="69">Sequence A</text>
+<text x="395" y="104">Sequence B</text>
+<text x="395" y="164">Sequence C</text>
+<text x="395" y="199">Sequence D</text>
+</g>
+<text x="40" y="115" font-size="12" fill="#536b83">Root</text>
+</svg>
+<p class="caption">Illustrative phylogenetic tree, not based on actual experimental data.</p>
+</div>
+
+<h3>Recommended Tools</h3>
+<div class="tool">
+<p><a href="https://www.megasoftware.net/" target="_blank">MEGA (Molecular Evolutionary Genetics Analysis)</a></p>
+<p>Sequence alignment, evolutionary distance estimation,
+phylogenetic tree construction and evolutionary analysis.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://itol.embl.de/" target="_blank">iTOL (Interactive Tree of Life)</a></p>
+<p>Interactive visualization, annotation and presentation of
+phylogenetic trees.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.phylogeny.fr/" target="_blank">Phylogeny.fr</a></p>
+<p>Online workflow for sequence alignment and phylogenetic analysis.</p>
+</div>
+
+<h3>Basic Workflow: Building a Phylogenetic Tree</h3>
+<div class="steps">
+<ol>
+<li>Select homologous DNA or protein sequences from NCBI.</li>
+<li>Download the sequences in FASTA format.</li>
+<li>Perform multiple sequence alignment using Clustal Omega or MEGA.</li>
+<li>Inspect the alignment and remove unsuitable or poor-quality sequences where justified.</li>
+<li>Open the alignment in MEGA.</li>
+<li>Select an appropriate evolutionary model and tree-building method.</li>
+<li>Construct the tree and assess branch support using an appropriate bootstrap analysis.</li>
+<li>Export the tree and visualize it using iTOL if desired.</li>
+</ol>
+</div>
+
+<h3>Important Concepts</h3>
+<ul>
+<li><b>Branch:</b> Represents an evolutionary lineage.</li>
+<li><b>Node:</b> Represents a branching point or inferred common ancestor.</li>
+<li><b>Clade:</b> A group consisting of an ancestor and its descendants.</li>
+<li><b>Bootstrap value:</b> Indicates how consistently a branch is recovered in resampling analysis.</li>
+<li><b>Evolutionary distance:</b> An estimate of sequence divergence under a specified model.</li>
+</ul>
+
+<div class="note">
+A phylogenetic tree does not directly tell us the percentage of
+shared ancestry or the exact number of generations between organisms.
+Tree interpretation depends on sequence choice, alignment,
+evolutionary model and sampling.
+</div>
+</section>
+
+<!-- PROTEIN -->
+<section class="card">
+<span class="tag">Proteomics</span>
+<h2>5. Protein Sequence Identification and Analysis</h2>
+
+<p>
+Protein bioinformatics involves studying amino acid sequences,
+protein functions, domains, motifs and evolutionary relationships.
+</p>
+
+<div class="tool">
+<p><a href="https://www.uniprot.org/" target="_blank">UniProt</a></p>
+<p>Protein sequences, functional annotations, protein names
+and biological information.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.ebi.ac.uk/interpro/" target="_blank">InterPro</a></p>
+<p>Protein families, domains and functional sites.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://blast.ncbi.nlm.nih.gov/Blast.cgi" target="_blank">BLASTp</a></p>
+<p>Compare an amino acid sequence against a protein database.</p>
+</div>
+
+<h3>Basic User Guide</h3>
+<div class="steps">
+<ol>
+<li>Open UniProt and search for an organism or protein name.</li>
+<li>Select the relevant protein record.</li>
+<li>Review the protein name, organism, accession number and annotation.</li>
+<li>Open the sequence section to inspect the amino acid sequence.</li>
+<li>Download the sequence in FASTA format if needed.</li>
+<li>Use BLASTp to search for similar protein sequences.</li>
+<li>Use InterPro to investigate domains and functional regions.</li>
+</ol>
+</div>
+
+<p><b>Remember:</b> Protein sequence similarity can help identify
+potential functional relationships, but experimental validation
+may still be necessary.</p>
+</section>
+
+<!-- PUBMED -->
+<section class="card">
+<span class="tag">Scientific Literature</span>
+<h2>6. PubMed: Finding Research Articles</h2>
+
+<p>
+PubMed is a database of biomedical and life science literature.
+It is useful for literature reviews, research proposals,
+systematic reviews and scientific discussions.
+</p>
+
+<div class="tool">
+<a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">Open PubMed</a>
+</div>
+
+<h3>Basic User Guide</h3>
+<div class="steps">
+<ol>
+<li>Open PubMed.</li>
+<li>Enter a topic or combination of keywords.</li>
+<li>Use AND, OR and NOT to refine your search.</li>
+<li>Apply filters such as publication date, article type and species.</li>
+<li>Read the abstract and identify relevant studies.</li>
+<li>Open the publisher's page or available full-text link.</li>
+<li>Save the PMID, DOI and citation details for referencing.</li>
+</ol>
+</div>
+
+<h3>Example Search Queries</h3>
+<ul>
+<li><code>Salmonella AND antimicrobial resistance</code></li>
+<li><code>Acinetobacter baumannii AND biofilm</code></li>
+<li><code>probiotics AND Ompok pabda</code></li>
+<li><code>molecular diagnostics AND bacterial infections</code></li>
+</ul>
+
+<div class="note">
+PubMed records do not always provide free full-text articles.
+Check the publication's access conditions before downloading.
+</div>
+</section>
+
+<!-- PROTEIN STRUCTURE -->
+<section class="card">
+<span class="tag">Structural Bioinformatics</span>
+<h2>7. Protein 3D Structure and Protein Folding</h2>
+
+<p>
+Proteins fold into three-dimensional structures that influence
+their biological functions. Structural bioinformatics helps
+researchers investigate these structures and their interactions.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 230" xmlns="http://www.w3.org/2000/svg">
+<path d="M65 120 C90 35 150 190 195 100 S280 35 300 110 S390 190 430 85" fill="none" stroke="#2876ae" stroke-width="8" stroke-linecap="round"/>
+<path d="M65 120 C100 185 135 30 190 115 S280 185 310 95 S380 25 430 85" fill="none" stroke="#d18a4c" stroke-width="5" stroke-linecap="round"/>
+<g fill="#173e66" font-size="14">
+<text x="250" y="25" text-anchor="middle">Simplified protein folding illustration</text>
+</g>
+</svg>
+<p class="caption">Conceptual illustration only; not an actual protein structure.</p>
+</div>
+
+<h3>Useful Websites</h3>
+
+<div class="tool">
+<p><a href="https://alphafold.ebi.ac.uk/" target="_blank">AlphaFold Protein Structure Database</a></p>
+<p>Explore predicted protein structures and associated confidence information.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.rcsb.org/" target="_blank">RCSB Protein Data Bank (PDB)</a></p>
+<p>Explore experimentally determined macromolecular structures,
+including proteins and protein complexes.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.rcsb.org/3d-view" target="_blank">RCSB 3D Structure Viewer</a></p>
+<p>Interactively view available molecular structures.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.cgl.ucsf.edu/chimerax/" target="_blank">UCSF ChimeraX</a></p>
+<p>Advanced molecular structure visualization and analysis software.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://pymol.org/" target="_blank">PyMOL</a></p>
+<p>Protein and molecular structure visualization.</p>
+</div>
+
+<h3>Basic User Guide: Exploring a Protein Structure</h3>
+<div class="steps">
+<ol>
+<li>Search for a protein by name or UniProt accession in AlphaFold DB or RCSB PDB.</li>
+<li>Select the correct organism and protein record.</li>
+<li>Open the available 3D structure viewer.</li>
+<li>Rotate and zoom the structure to explore its shape.</li>
+<li>Inspect secondary structures such as alpha helices and beta sheets where available.</li>
+<li>Review confidence information for predicted structures or experimental details for PDB structures.</li>
+<li>Download the appropriate structure file if you want to analyze it in PyMOL or ChimeraX.</li>
+</ol>
+</div>
+
+<div class="note">
+AlphaFold structures are computational predictions, whereas
+many PDB structures are experimentally determined. A predicted
+structure should not be presented as an experimentally confirmed
+structure.
+</div>
+</section>
+
+<!-- DOCKING -->
+<section class="card">
+<span class="tag">Computer-Aided Drug Discovery</span>
+<h2>8. Molecular Docking</h2>
+
+<p>
+Molecular docking is a computational method used to investigate
+how a small molecule (ligand) may interact with a target protein.
+It can help generate hypotheses about molecular binding and
+potential drug candidates.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 210" xmlns="http://www.w3.org/2000/svg">
+<path d="M75 95 C85 20 180 30 190 90 C205 150 275 150 295 90 C325 20 420 35 425 105 C430 165 335 180 300 130 C270 85 210 85 185 130 C155 175 70 165 75 95Z" fill="#dceafa" stroke="#3977a8" stroke-width="3"/>
+<path d="M220 70 L245 95 L220 120 L260 120 L280 95 L260 70Z" fill="#e8a85f" stroke="#b77935" stroke-width="2"/>
+<text x="250" y="25" fill="#173e66" font-size="14" text-anchor="middle">Conceptual protein-ligand interaction</text>
+<text x="250" y="195" fill="#536b83" font-size="12" text-anchor="middle">Illustrative diagram only</text>
+</svg>
+</div>
+
+<h3>Useful Platforms</h3>
+
+<div class="tool">
+<p><a href="https://cadd.labshare.cn/cb-dock2/" target="_blank">CB-Dock2</a></p>
+<p>Online protein-ligand docking and binding cavity analysis.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.swissdock.ch/" target="_blank">SwissDock</a></p>
+<p>Web-based molecular docking platform.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://vina.scripps.edu/" target="_blank">AutoDock Vina</a></p>
+<p>Open-source molecular docking software.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.rcsb.org/" target="_blank">RCSB PDB</a></p>
+<p>Source for protein structures used in structural analysis.</p>
+</div>
+
+<h3>Basic Molecular Docking Workflow</h3>
+<div class="steps">
+<ol>
+<li>Select a biologically relevant target protein.</li>
+<li>Find its structure in RCSB PDB or another appropriate structural resource.</li>
+<li>Identify a suitable ligand from a chemical database or a validated source.</li>
+<li>Prepare protein and ligand structures according to the docking software requirements.</li>
+<li>Define the binding region or search space using an appropriate method.</li>
+<li>Run the docking analysis.</li>
+<li>Inspect predicted binding poses and interactions.</li>
+<li>Interpret docking scores cautiously and consider experimental validation.</li>
+</ol>
+</div>
+
+<div class="note">
+Docking scores are computational estimates, not proof of drug
+effectiveness, binding affinity or clinical activity. Protein
+preparation, protonation, ligand geometry and validation influence
+the results.
+</div>
+</section>
+
+<!-- PRIMER DESIGN -->
+<section class="card">
+<span class="tag">Molecular Research</span>
+<h2>9. Primer Design and Analysis</h2>
+
+<p>
+Primers are short DNA sequences used to define the region amplified
+during PCR. Bioinformatics tools help researchers design and
+evaluate primer candidates.
+</p>
+
+<div class="tool">
+<p><a href="https://www.ncbi.nlm.nih.gov/tools/primer-blast/" target="_blank">NCBI Primer-BLAST</a></p>
+<p>Design PCR primers and check their potential specificity against selected databases.</p>
+</div>
+
+<div class="tool">
+<p><a href="https://www.idtdna.com/pages/tools/oligoanalyzer" target="_blank">IDT OligoAnalyzer</a></p>
+<p>Analyze primer properties, melting temperature and potential secondary structures.</p>
+</div>
+
+<h3>Basic Workflow</h3>
+<div class="steps">
+<ol>
+<li>Obtain the target DNA sequence.</li>
+<li>Open NCBI Primer-BLAST.</li>
+<li>Enter the target sequence or accession number.</li>
+<li>Specify the required PCR product size and other design parameters.</li>
+<li>Review candidate primer pairs.</li>
+<li>Evaluate specificity and potential off-target amplification.</li>
+<li>Check primer properties and validate experimentally.</li>
+</ol>
+</div>
+</section>
+
+<!-- OTHER TOOLS -->
+<section class="card">
+<span class="tag">Additional Bioinformatics Tools</span>
+<h2>10. Other Useful Websites and Software</h2>
+
+<div class="tool">
+<h3>STRING</h3>
+<a href="https://string-db.org/" target="_blank">Open STRING Database</a>
+<p>Explore known and predicted protein-protein associations and functional networks.</p>
+</div>
+
+<div class="tool">
+<h3>KEGG</h3>
+<a href="https://www.genome.jp/kegg/" target="_blank">Open KEGG</a>
+<p>Explore biological pathways, genes, enzymes and metabolic networks.</p>
+</div>
+
+<div class="tool">
+<h3>Gene Expression Omnibus (GEO)</h3>
+<a href="https://www.ncbi.nlm.nih.gov/geo/" target="_blank">Open NCBI GEO</a>
+<p>Explore public gene expression and functional genomics datasets.</p>
+</div>
+
+<div class="tool">
+<h3>Galaxy</h3>
+<a href="https://usegalaxy.org/" target="_blank">Open Galaxy</a>
+<p>Web-based platform for reproducible computational biology workflows.</p>
+</div>
+
+<div class="tool">
+<h3>RCSB PDB and PubChem</h3>
+<a href="https://pubchem.ncbi.nlm.nih.gov/" target="_blank">Open PubChem</a>
+<p>Explore chemical compounds, structures, properties and identifiers.</p>
+</div>
+
+<div class="tool">
+<h3>MEGA</h3>
+<a href="https://www.megasoftware.net/" target="_blank">Download MEGA</a>
+<p>Evolutionary analysis, sequence alignment and phylogenetic trees.</p>
+</div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="card">
+<h2>11. A Complete Bioinformatics Research Workflow</h2>
+
+<p>For a simple sequence-based research project, the following
+workflow can be used as a starting point:</p>
+
+<div class="steps">
+<ol>
+<li><b>Literature search:</b> Find previous research using PubMed.</li>
+<li><b>Sequence retrieval:</b> Obtain relevant DNA or protein sequences from NCBI or UniProt.</li>
+<li><b>Sequence identification:</b> Use BLAST to identify similar sequences.</li>
+<li><b>Multiple alignment:</b> Align selected sequences using Clustal Omega.</li>
+<li><b>Evolutionary analysis:</b> Construct a phylogenetic tree using MEGA.</li>
+<li><b>Protein analysis:</b> Investigate protein domains using InterPro.</li>
+<li><b>Structure analysis:</b> Explore protein structures using AlphaFold DB or PDB.</li>
+<li><b>Docking:</b> Investigate potential protein-ligand interactions using a suitable docking platform.</li>
+<li><b>Interpretation:</b> Document methods, limitations and results carefully.</li>
+</ol>
+</div>
+</section>
+
+<section class="card">
+<h2>12. Important Bioinformatics Terms</h2>
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>FASTA</td><td>Text format for biological sequences.</td></tr>
+<tr><td>Accession Number</td><td>Unique identifier for a database record.</td></tr>
+<tr><td>Homology</td><td>Evolutionary relationship due to common ancestry.</td></tr>
+<tr><td>Sequence Identity</td><td>Percentage of identical positions in an alignment.</td></tr>
+<tr><td>Sequence Similarity</td><td>Measure of resemblance between aligned sequences.</td></tr>
+<tr><td>Phylogeny</td><td>Evolutionary history and relationships.</td></tr>
+<tr><td>Proteomics</td><td>Large-scale study of proteins.</td></tr>
+<tr><td>Genomics</td><td>Study of genomes.</td></tr>
+<tr><td>Docking</td><td>Computational prediction of molecular interactions.</td></tr>
+<tr><td>Genome Annotation</td><td>Identification and description of genomic features.</td></tr>
+</table>
+</section>
+
+<section class="card">
+<h2>Further Learning Resources</h2>
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/education/" target="_blank">NCBI Education</a></li>
+<li><a href="https://www.ebi.ac.uk/training/" target="_blank">EMBL-EBI Training</a></li>
+<li><a href="https://www.bioinformatics.babraham.ac.uk/training/" target="_blank">Babraham Bioinformatics Training</a></li>
+<li><a href="https://software-carpentry.org/lessons/" target="_blank">Software Carpentry Lessons</a></li>
+<li><a href="https://www.ebi.ac.uk/training/online/" target="_blank">EMBL-EBI Online Courses</a></li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Important Note</h2>
+<p>
+This page is an educational introduction to bioinformatics
+databases and computational tools. Database records and software
+features may change over time. Always consult the official
+documentation, record metadata and validated research methods
+before using computational results in scientific publications.
+</p>
+</section>
+
+</div>
+
+<footer>
+<p>Maisha's Knowledge Portfolio | Bioinformatics & Software</p>
+<p>Learn. Analyze. Discover.</p>
+</footer>
+
+</body>
+</html>

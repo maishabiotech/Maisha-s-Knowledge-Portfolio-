@@ -16,9 +16,7 @@ gtag('config', 'G-75CD498TE3');
 </script>
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
@@ -32,31 +30,22 @@ header {
     background: linear-gradient(135deg, #101d3b, #245b83);
     color: white;
     text-align: center;
-    padding: 50px 20px;
+    padding: 45px 18px;
 }
 
-header h1 {
-    font-size: 32px;
-    margin: 0;
-}
-
-header p {
-    max-width: 700px;
-    margin: 12px auto 0;
-    color: #e1eaf5;
-}
+header h1 { margin: 0; font-size: 32px; }
+header p { color: #e1eaf5; }
 
 nav {
     background: white;
-    padding: 15px;
+    padding: 14px;
     text-align: center;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 nav a {
     color: #173d60;
     text-decoration: none;
-    margin: 7px 12px;
+    margin: 7px 10px;
     display: inline-block;
     font-weight: bold;
 }
@@ -64,32 +53,27 @@ nav a {
 .container {
     max-width: 1100px;
     margin: auto;
-    padding: 30px 18px;
+    padding: 25px 16px;
 }
 
-.intro {
+.intro, .fun-box, .game-box {
     background: white;
-    padding: 25px;
+    padding: 23px;
     border-radius: 15px;
-    margin-bottom: 30px;
-    box-shadow: 0 3px 12px rgba(20,45,75,0.06);
-}
-
-.intro h2 {
-    color: #173d60;
-    margin-top: 0;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(20,45,75,0.07);
 }
 
 .section-title {
-    color: #173d60;
     text-align: center;
+    color: #173d60;
     margin: 35px 0 22px;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
 }
 
 .card {
@@ -97,47 +81,86 @@ nav a {
     background: white;
     text-decoration: none;
     color: #263449;
-    padding: 25px;
-    border-radius: 16px;
-    box-shadow: 0 3px 12px rgba(20,45,75,0.07);
+    padding: 23px;
+    border-radius: 15px;
     border: 1px solid #e8edf4;
-    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 3px 12px rgba(20,45,75,0.06);
+    transition: 0.2s;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(20,45,75,0.12);
+.card:hover { transform: translateY(-4px); }
+
+.icon { font-size: 36px; }
+.card h3 { color: #245b83; margin-bottom: 8px; }
+.card p { color: #5c6878; font-size: 14px; }
+.explore { color: #1768a5; font-weight: bold; font-size: 14px; }
+
+.fun-box {
+    background: linear-gradient(135deg, #fff8e8, #fff1d9);
+    border: 1px solid #f5dfb6;
 }
 
-.icon {
-    font-size: 38px;
-    margin-bottom: 12px;
+.fun-fact {
+    background: white;
+    border-radius: 12px;
+    padding: 17px;
+    margin: 13px 0;
 }
 
-.card h3 {
-    color: #245b83;
-    margin: 0 0 10px;
-    font-size: 20px;
+.fun-fact h3 { color: #9a6212; margin-top: 0; }
+
+.game-box {
+    background: linear-gradient(135deg, #edf5ff, #f4efff);
+    border: 1px solid #dce5f5;
 }
 
-.card p {
-    font-size: 14px;
-    color: #5c6878;
-    min-height: 90px;
-}
-
-.explore {
-    color: #1768a5;
-    font-weight: bold;
-    font-size: 14px;
-}
-
-.note {
-    background: #eaf2f9;
-    border-left: 4px solid #245b83;
+.game-question {
+    background: white;
     padding: 18px;
-    border-radius: 8px;
-    margin-top: 35px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.choice {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: white;
+    border: 1px solid #cbd8e8;
+    border-radius: 9px;
+    padding: 13px;
+    margin: 9px 0;
+    font-size: 15px;
+    cursor: pointer;
+    color: #263449;
+}
+
+.choice:hover { background: #edf5ff; }
+
+.choice:disabled {
+    cursor: default;
+    opacity: 0.85;
+}
+
+.game-button {
+    background: #245b83;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#feedback {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#score {
+    color: #245b83;
+    font-weight: bold;
 }
 
 footer {
@@ -145,13 +168,8 @@ footer {
     color: white;
     text-align: center;
     padding: 25px;
-    margin-top: 40px;
+    margin-top: 35px;
 }
-
-footer p {
-    margin: 5px;
-}
-
 </style>
 </head>
 
@@ -159,10 +177,7 @@ footer p {
 
 <header>
     <h1>My Learning Hub</h1>
-    <p>
-        Explore scientific knowledge, laboratory techniques,
-        biotechnology, molecular biology and emerging discoveries.
-    </p>
+    <p>Explore science, discover something unexpected and challenge your scientific mind!</p>
 </header>
 
 <nav>
@@ -175,108 +190,289 @@ footer p {
 <div class="container">
 
 <section class="intro">
-    <h2>Welcome to the Learning Hub</h2>
+    <h2>Welcome to the Learning Hub!</h2>
     <p>
-        This is a collection of educational resources covering
-        different areas of biotechnology and biological sciences.
-        Each section introduces important concepts, laboratory
-        practices, scientific tools and useful learning resources.
-    </p>
-    <p>
-        Whether you are a biotechnology student, researcher or
-        science enthusiast, explore the topics and expand your
-        scientific knowledge.
+        A space for curious minds. Explore biotechnology,
+        microbiology, molecular biology, laboratory science
+        and bioinformatics. And when you need a break from
+        serious learning, enjoy some science fun and genetics games!
     </p>
 </section>
 
-<h2 class="section-title">Explore Learning Categories</h2>
+<h2 class="section-title">🔬 Explore Scientific Learning</h2>
 
 <div class="grid">
 
 <a href="medical-microbiology.html" class="card">
     <div class="icon">🦠</div>
     <h3>Medical Microbiology</h3>
-    <p>
-        Explore clinically important microorganisms, bacterial
-        identification, culture characteristics, antimicrobial
-        resistance, diagnostic tests and clinical microbiology.
-    </p>
+    <p>Explore microorganisms, bacterial identification, clinical diagnostics, culture characteristics and antimicrobial resistance.</p>
     <span class="explore">Explore Medical Microbiology →</span>
 </a>
 
 <a href="lab-techniques.html" class="card">
     <div class="icon">🧪</div>
     <h3>Laboratory Techniques</h3>
-    <p>
-        Learn about specimen collection, media preparation,
-        aseptic techniques, bacterial culture, Gram staining,
-        biochemical tests, AST, DNA extraction and PCR.
-    </p>
+    <p>Learn specimen processing, aseptic techniques, culture methods, Gram staining, biochemical tests, AST, PCR and more.</p>
     <span class="explore">Explore Laboratory Techniques →</span>
 </a>
 
 <a href="instruments-tools.html" class="card">
     <div class="icon">🔬</div>
     <h3>Instruments & Tools</h3>
-    <p>
-        Understand laboratory instruments, their working
-        principles, major components, applications and safety
-        precautions in microbiology and biotechnology laboratories.
-    </p>
+    <p>Understand laboratory instruments, working principles, applications, components and safety precautions.</p>
     <span class="explore">Explore Instruments & Tools →</span>
 </a>
 
 <a href="molecular-biology.html" class="card">
     <div class="icon">🧬</div>
     <h3>Molecular Biology</h3>
-    <p>
-        Explore DNA, RNA, gene expression, PCR, DNA extraction,
-        gel electrophoresis, molecular diagnostics, genetic
-        engineering and molecular research.
-    </p>
+    <p>Explore DNA, RNA, gene expression, PCR, molecular diagnostics, genetic engineering and cellular processes.</p>
     <span class="explore">Explore Molecular Biology →</span>
 </a>
 
 <a href="bioinformatics.html" class="card">
     <div class="icon">💻</div>
     <h3>Bioinformatics & Software</h3>
-    <p>
-        Learn NCBI sequence retrieval, BLAST, multiple sequence
-        alignment, phylogenetic trees, protein analysis,
-        AlphaFold, molecular docking and PubMed research.
-    </p>
+    <p>Learn NCBI, BLAST, sequence alignment, phylogenetic trees, protein analysis, AlphaFold and molecular docking.</p>
     <span class="explore">Explore Bioinformatics →</span>
 </a>
 
 <a href="science-news.html" class="card">
-    <div class="icon">🌍</div>
-    <h3>Science Facts & Discoveries</h3>
-    <p>
-        Discover recent scientific developments, new genetic
-        findings, biotechnology innovations and emerging
-        technologies with references to original sources.
-    </p>
-    <span class="explore">Explore Science Discoveries →</span>
+    <div class="icon">📰</div>
+    <h3>Science News & Discoveries</h3>
+    <p>Explore scientific developments, new discoveries, biotechnology innovations and research updates with references.</p>
+    <span class="explore">Explore Science News →</span>
 </a>
 
 </div>
 
-<div class="note">
-    <strong>Learning Tip:</strong>
+<h2 class="section-title">✨ Science Fun Zone</h2>
+
+<section class="fun-box">
+    <h2>Did You Know?</h2>
+    <p>Science is full of surprising facts. Here are a few to make you smile and think!</p>
+
+    <div class="fun-fact">
+        <h3>🧬 1. Your DNA is incredibly long!</h3>
+        <p>
+            If the DNA from all the cells in an adult human body
+            were stretched out, the total length would be enormous
+            — often estimated at around 100 billion kilometres.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🐙 2. Octopuses have three hearts!</h3>
+        <p>
+            Two hearts pump blood to the gills, while the third
+            pumps it to the rest of the body.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🦴 3. Babies have more bones than adults!</h3>
+        <p>
+            Babies are born with around 270 bones. Many fuse
+            together as they grow, leaving most adults with 206.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🦠 4. Your body is an ecosystem!</h3>
+        <p>
+            Trillions of microorganisms live in and on the human
+            body. Many are important for digestion, immunity
+            and maintaining normal body functions.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🌌 5. You are made of ancient elements!</h3>
+        <p>
+            Many elements in our bodies, including much of our
+            carbon, oxygen and iron, were formed through
+            processes in earlier generations of stars.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🧫 6. Some bacteria can survive extreme environments!</h3>
+        <p>
+            Certain extremophiles live in environments with
+            extreme heat, acidity, salinity or pressure.
+        </p>
+    </div>
+
+    <div class="fun-fact">
+        <h3>🌱 7. Plants can communicate chemically!</h3>
+        <p>
+            Plants can release airborne chemical signals in
+            response to damage and other environmental stresses.
+        </p>
+    </div>
+
+    <p><strong>Curiosity is the beginning of discovery!</strong></p>
+</section>
+
+<h2 class="section-title">🎮 Genetic Gaming Arena</h2>
+
+<section class="game-box">
+    <h2>🧬 Genetics Challenge: Test Your Knowledge</h2>
     <p>
-        Read the concepts, explore the linked resources and
-        connect theoretical knowledge with laboratory practice.
-        Always follow institutional SOPs and appropriate safety
-        guidelines when performing laboratory procedures.
+        Ready to challenge your genetics knowledge?
+        Answer the questions and see how many you get right!
     </p>
-</div>
+
+    <p id="score">Score: 0 / 5</p>
+
+    <div class="game-question">
+        <h3 id="question">Question 1</h3>
+        <div id="answers"></div>
+        <p id="feedback"></p>
+        <button class="game-button" id="next" onclick="nextQuestion()" style="display:none;">
+            Next Question →
+        </button>
+        <button class="game-button" id="restart" onclick="restartGame()" style="display:none;">
+            Play Again ↻
+        </button>
+    </div>
+</section>
+
+<section class="intro">
+    <h2>Keep Exploring!</h2>
+    <p>
+        Learning science does not always have to feel like
+        studying a textbook. Stay curious, ask questions,
+        experiment with ideas and enjoy discovering how
+        the natural world works.
+    </p>
+</section>
 
 </div>
 
 <footer>
     <p><strong>Maisha's Knowledge Portfolio</strong></p>
-    <p>Biotechnology | Molecular Biology | Research | Scientific Learning</p>
+    <p>Biotechnology | Molecular Biology | Research | Science</p>
 </footer>
+
+<script>
+const questions = [
+{
+q: "What is the basic unit of heredity?",
+a: ["Protein", "Gene", "Lipid", "Cell membrane"],
+correct: 1,
+why: "A gene is a segment of DNA that carries hereditary information."
+},
+{
+q: "Which nitrogenous base is found in RNA instead of thymine?",
+a: ["Adenine", "Guanine", "Uracil", "Cytosine"],
+correct: 2,
+why: "RNA uses uracil (U) in place of thymine (T)."
+},
+{
+q: "If an organism has genotype Aa, what is its genotype called?",
+a: ["Homozygous dominant", "Heterozygous", "Homozygous recessive", "Hemizygous"],
+correct: 1,
+why: "Aa contains two different alleles, so it is heterozygous."
+},
+{
+q: "Which molecule carries genetic information in most living organisms?",
+a: ["DNA", "Glucose", "ATP", "Cholesterol"],
+correct: 0,
+why: "DNA stores hereditary information in most living organisms."
+},
+{
+q: "What is the complementary DNA sequence of ATGC?",
+a: ["ATGC", "TACG", "UACG", "GCTA"],
+correct: 1,
+why: "A pairs with T, and G pairs with C. So ATGC becomes TACG."
+}
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+function showQuestion() {
+    answered = false;
+    document.getElementById("question").textContent =
+        "Question " + (current + 1) + " of " + questions.length +
+        ": " + questions[current].q;
+
+    document.getElementById("feedback").textContent = "";
+    document.getElementById("next").style.display = "none";
+    document.getElementById("restart").style.display = "none";
+
+    const answers = document.getElementById("answers");
+    answers.innerHTML = "";
+
+    questions[current].a.forEach((answer, index) => {
+        const button = document.createElement("button");
+        button.className = "choice";
+        button.textContent = answer;
+        button.onclick = () => checkAnswer(index, button);
+        answers.appendChild(button);
+    });
+
+    document.getElementById("score").textContent =
+        "Score: " + score + " / " + questions.length;
+}
+
+function checkAnswer(index, selectedButton) {
+    if (answered) return;
+    answered = true;
+
+    const q = questions[current];
+    const buttons = document.querySelectorAll(".choice");
+
+    buttons.forEach((button, i) => {
+        button.disabled = true;
+        if (i === q.correct) {
+            button.style.border = "2px solid #218838";
+        }
+    });
+
+    if (index === q.correct) {
+        score++;
+        document.getElementById("feedback").textContent =
+            "✓ Correct! " + q.why;
+        document.getElementById("feedback").style.color = "#218838";
+    } else {
+        document.getElementById("feedback").textContent =
+            "Not quite! " + q.why;
+        document.getElementById("feedback").style.color = "#b04444";
+        selectedButton.style.border = "2px solid #b04444";
+    }
+
+    document.getElementById("score").textContent =
+        "Score: " + score + " / " + questions.length;
+
+    if (current < questions.length - 1) {
+        document.getElementById("next").style.display = "inline-block";
+    } else {
+        document.getElementById("restart").style.display = "inline-block";
+        document.getElementById("next").style.display = "none";
+        document.getElementById("feedback").textContent +=
+            " Final score: " + score + " out of " + questions.length + "!";
+    }
+}
+
+function nextQuestion() {
+    if (current < questions.length - 1) {
+        current++;
+        showQuestion();
+    }
+}
+
+function restartGame() {
+    current = 0;
+    score = 0;
+    showQuestion();
+}
+
+showQuestion();
+</script>
 
 </body>
 </html>
